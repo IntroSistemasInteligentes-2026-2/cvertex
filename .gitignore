@@ -1,0 +1,22 @@
+# Claves y configuración local
+.env
+.env.*
+!.env.ejemplo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# JavaScript
+node_modules/
+dist/
+build/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
