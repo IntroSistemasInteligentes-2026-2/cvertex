@@ -1,0 +1,81 @@
+{
+  "motor": "llm",
+  "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+  "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "version_prompt_preguntas": "entrevista_preguntas_v2",
+  "version_prompt_evaluacion": "entrevista_evaluacion_v4",
+  "parametros_generacion": {
+    "temperatura": 0,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "perfil_id": "perfil_sint_001",
+  "version_perfil": 1,
+  "vacante_id": "vacante_sint_001",
+  "version_vacante": 1,
+  "errores": [],
+  "limitaciones": [
+    "Las evaluaciones requieren revisión humana; no son decisiones de contratación.",
+    "Una o más respuestas quedaron pendientes de evaluación."
+  ],
+  "tiempo_preguntas_segundos": 66.17,
+  "caso_validacion": "Respuestas sintéticas controladas según requisito; no se modificaron las entradas originales.",
+  "tiempo_evaluacion_segundos": 357.98,
+  "preguntas_pendientes": [
+    {
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "motivo": "Dos salidas del modelo inválidas; último error: evidencias_criterios.razonamiento: la cita no es un fragmento exacto de texto_respuesta..",
+      "codigo_error": "evidencia_llm_invalida"
+    }
+  ],
+  "evidencias_puntajes": [
+    {
+      "respuesta_id": "respuesta_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "citas_por_criterio": {
+        "claridad": "En este caso sintético usé Python con pandas para limpiar una tabla de ventas: identifiqué filas duplicadas y fechas nulas, eliminé duplicados y marqué las fechas faltantes. Comparé el número de filas y revisé una muestra antes y después; documenté los cambios en un reporte de seguimiento. No afirmo que ese ejercicio haya sido trabajo real.",
+        "cobertura": "En este caso sintético usé Python con pandas para limpiar una tabla de ventas: identifiqué filas duplicadas y fechas nulas, eliminé duplicados y marqué las fechas faltantes. Comparé el número de filas y revisé una muestra antes y después; documenté los cambios en un reporte de seguimiento. No afirmo que ese ejercicio haya sido trabajo real.",
+        "pertinencia": "En este caso sintético usé Python con pandas para limpiar una tabla de ventas: identifiqué filas duplicadas y fechas nulas, eliminé duplicados y marqué las fechas faltantes. Comparé el número de filas y revisé una muestra antes y después; documenté los cambios en un reporte de seguimiento. No afirmo que ese ejercicio haya sido trabajo real.",
+        "razonamiento": "En este caso sintético usé Python con pandas para limpiar una tabla de ventas: identifiqué filas duplicadas y fechas nulas, eliminé duplicados y marqué las fechas faltantes. Comparé el número de filas y revisé una muestra antes y después; documenté los cambios en un reporte de seguimiento. No afirmo que ese ejercicio haya sido trabajo real."
+      },
+      "omisiones": []
+    },
+    {
+      "respuesta_id": "respuesta_sint_003",
+      "pregunta_id": "entrevista_sint_001_pregunta_03",
+      "citas_por_criterio": {
+        "claridad": "Para este caso sintético se supone una experiencia de seis meses en análisis de datos. Durante ese período limpié tablas con Python y preparé reportes con SQL: revisé duplicados, agrupé resultados por mes y comparé totales con los datos de origen. Es una afirmación ficticia creada para probar el evaluador, no una experiencia laboral verificada.",
+        "cobertura": "Durante ese período limpié tablas con Python y preparé reportes con SQL: revisé duplicados, agrupé resultados por mes y comparé totales con los datos de origen.",
+        "pertinencia": "limpié tablas con Python y preparé reportes con SQL: revisé duplicados, agrupé resultados por mes y comparé totales con los datos de origen.",
+        "razonamiento": "Para este caso sintético se supone una experiencia de seis meses en análisis de datos. Durante ese período limpié tablas con Python y preparé reportes con SQL: revisé duplicados, agrupé resultados por mes y comparé totales con los datos de origen. Es una afirmación ficticia creada para probar el evaluador, no una experiencia laboral verificada."
+      },
+      "omisiones": []
+    }
+  ],
+  "fallos_inferencia": [
+    {
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "intento": 1,
+      "codigo_error": "evidencia_llm_invalida",
+      "detalle": "evidencias_criterios.pertinencia: la cita no es un fragmento exacto de texto_respuesta."
+    },
+    {
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "intento": 1,
+      "codigo_error": "evidencia_llm_invalida",
+      "detalle": "evidencias_criterios.cobertura: la cita no es un fragmento exacto de texto_respuesta."
+    },
+    {
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "intento": 2,
+      "codigo_error": "evidencia_llm_invalida",
+      "detalle": "evidencias_criterios.razonamiento: la cita no es un fragmento exacto de texto_respuesta."
+    },
+    {
+      "pregunta_id": "entrevista_sint_001_pregunta_03",
+      "intento": 1,
+      "codigo_error": "evidencia_llm_invalida",
+      "detalle": "evidencias_criterios.razonamiento: la cita no es un fragmento exacto de texto_respuesta."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "respuestas_evaluadas": 3,
+      "promedio_por_criterio": {
+        "pertinencia": 1,
+        "cobertura": 2,
+        "razonamiento": 2,
+        "claridad": 2
+      },
+      "fortalezas": [
+        "Menciona explícitamente python.",
+        "Menciona una acción de verificación.",
+        "Menciona explícitamente sql.",
+        "Menciona explícitamente el mínimo de experiencia."
+      ],
+      "acciones_mejora": [
+        "Solicita revisión humana de la calidad técnica y aporta evidencia concreta de los resultados."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "transcripcion_id": "transcripcion_363881989d904bf88e8dc8a737b09c31",
+      "audio_ref": "C:\\Dev\\CVertex\\cvertex\\datos\\audio\\prueba_es.wav",
+      "texto_transcrito": null,
+      "texto_final": null,
+      "idioma": "es",
+      "origen_idioma": "configurado",
+      "modelo": "base",
+      "dispositivo": "cpu",
+      "tipo_computo": "int8",
+      "estado_procesamiento": "fallida",
+      "estado_confirmacion": "no_aplica",
+      "segmentos": [],
+      "duracion_audio_segundos": 16.21,
+      "tiempo_transcripcion_segundos": 0.004,
+      "advertencias": [],
+      "error": {
+        "codigo": "dependencia_no_instalada",
+        "detalle": "Instala el grupo opcional [voz] en Python 3.12."
+      }
+    }
+  ]
+}

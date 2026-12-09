@@ -1,0 +1,19 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "respuestas_evaluadas": 0,
+      "promedio_por_criterio": {
+        "pertinencia": null,
+        "cobertura": null,
+        "razonamiento": null,
+        "claridad": null
+      },
+      "fortalezas": [],
+      "acciones_mejora": [
+        "Revisión pendiente de: entrevista_sint_001_pregunta_01, entrevista_sint_001_pregunta_02, entrevista_sint_001_pregunta_03."
+      ]
+    }
+  ]
+}

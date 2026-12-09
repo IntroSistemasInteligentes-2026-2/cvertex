@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CVertex · Recomendaciones laborales</title>
+  <style>
+    :root{font:16px system-ui,sans-serif;color:#182830;background:#f1f5f4}
+    body{max-width:760px;margin:3rem auto;padding:0 1rem}
+    h1{margin:.25rem 0;font-size:clamp(2rem,6vw,3.3rem);letter-spacing:-.05em}
+    h2{margin-top:0;font-size:1.2rem} header{margin-bottom:1.5rem}
+    section,form,.resultado{background:#fff;border:1px solid #d6e3dc;border-radius:14px;padding:1.2rem;margin-bottom:1rem}
+    label{display:block;font-weight:650;margin:.75rem 0 .25rem}
+    input,textarea,button,select{font:inherit} textarea,input:not([type=file]),select{box-sizing:border-box;width:100%;border:1px solid #829991;border-radius:6px;padding:.55rem}
+    textarea{min-height:4rem;resize:vertical}
+    button{border:0;border-radius:8px;padding:.62rem .9rem;background:#145847;color:white;cursor:pointer;margin-top:1rem}
+    button:disabled{opacity:.55;cursor:wait}
+    #estado{min-height:1.4rem;font-weight:600}
+    small{color:#40594f} ol{padding-left:1.3rem} .resultado p{margin:.35rem 0}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>CVertex</h1>
+    <p>Confirma tus habilidades y encuentra hasta cinco vacantes.</p>
+  </header>
+  <section>
+    <h2>Perfil manual</h2>
+    <button id="perfil-manual" type="button">Crear perfil manual</button>
+  </section>
+  <form id="subida">
+    <h2>Hoja de vida</h2>
+    <label for="pdf">Archivo PDF con texto seleccionable</label>
+    <input id="pdf" name="file" type="file" accept=".pdf,application/pdf" required>
+    <br><button>Extraer perfil</button>
+  </form>
+  <details>
+    <summary>Usar un perfil JSON preparado (sin extraer un CV)</summary>
+    <form id="perfil-preparado">
+      <label for="perfil-json">Perfil compatible con POST /recomendaciones</label>
+      <textarea id="perfil-json" placeholder='{"habilidades":["Python"],"cargo_objetivo":"Analista de datos","tipo_dato":"ficticio"}'></textarea>
+      <button>Revisar perfil JSON</button>
+    </form>
+  </details>
+  <p id="estado" role="status" aria-live="polite"></p>
+  <form id="revision" hidden>
+    <h2>Revisar perfil</h2>
+    <label for="habilidades">Habilidades confirmadas (una por línea)</label><textarea id="habilidades" required></textarea>
+    <label for="cargo">Cargo o área de interés (opcional)</label><input id="cargo">
+    <label for="descripcion">Descripción profesional (opcional)</label>
+    <textarea id="descripcion" maxlength="500"></textarea>
+    <label for="experiencia">Experiencia</label><textarea id="experiencia"></textarea>
+    <label for="meses">Meses de experiencia total (opcional)</label>
+    <input id="meses" type="number" min="0" step="1" placeholder="Desconocida">
+    <label for="educacion">Educación</label><textarea id="educacion"></textarea>
+    <label for="tipo-dato">Tipo de perfil</label>
+    <select id="tipo-dato" required>
+      <option value="">Elige una opción</option>
+      <option value="real">Real</option>
+      <option value="ficticio">Ficticio</option>
+    </select>
+    <p><small>Los datos son declarados. Cada versión se conserva en memoria hasta reiniciar el servidor.</small></p>
+    <label for="metodo">Método de recomendación</label>
+    <select id="metodo">
+      <option value="tfidf">TF-IDF</option>
+      <option value="embeddings">E5 semántico</option>
+      <option value="embeddings_con_requisitos">E5 con requisitos</option>
+    </select>
+    <button>Confirmar perfil y recomendar</button>
+  </form>
+  <section id="ranking" hidden>
+    <h2>Vacantes recomendadas</h2>
+    <small>Catálogo inicial de vacantes sintéticas.</small>
+    <ol id="resultados"></ol>
+  </section>
+  <section id="asistente" hidden>
+    <h2>Consultar una vacante</h2>
+    <p id="vacante-seleccionada"></p>
+    <form id="consulta-asistente">
+      <label for="pregunta-asistente">Pregunta sobre esta recomendación</label>
+      <textarea id="pregunta-asistente" maxlength="500" required>¿Por qué me recomiendas esta vacante?</textarea>
+      <button>Consultar a Qwen3</button>
+    </form>
+    <p id="respuesta-asistente" role="status"></p>
+    <ul id="advertencias-asistente"></ul>
+    <h3>Fuentes utilizadas</h3>
+    <ul id="evidencias-asistente"></ul>
+  </section>
+  <section id="entrevista" hidden>
+    <h2>Practicar entrevista</h2>
+    <p id="entrevista-vacante"></p>
+    <p id="entrevista-estado" role="status"></p>
+    <form id="iniciar-entrevista">
+      <label for="cantidad-preguntas">Cantidad de preguntas</label>
+      <select id="cantidad-preguntas"><option>3</option><option>4</option><option>5</option></select>
+      <label for="motor-entrevista">Motor</label>
+      <select id="motor-entrevista"><option value="llm">Qwen3</option><option value="reglas">Reglas (demostración)</option></select>
+      <label for="modalidad-entrevista">Modalidad de respuesta</label>
+      <select id="modalidad-entrevista"><option value="texto">Texto</option><option value="voz">Voz</option></select>
+      <button>Generar preguntas</button>
+    </form>
+    <form id="responder-entrevista" hidden>
+      <div id="preguntas-entrevista"></div>
+      <button id="evaluar-entrevista">Guardar respuestas y evaluar</button>
+    </form>
+    <button id="reintentar-evaluacion" type="button" hidden>Reintentar evaluaciones pendientes</button>
+    <div id="resultados-entrevista" aria-live="polite"></div>
+  </section>
+</main>
+<script>
+  const porId = (id) => document.getElementById(id);
+  let perfil;
+  let vacanteSeleccionada;
+  let vacanteEntrevista;
+  let entrevistaActual;
+  const grabaciones = new Map();
+  let grabadorActual = null;
+  let metodoRanking = "tfidf";
+  const camposTexto = {
+    cargo: "cargo_objetivo", experiencia: "experiencia_texto", educacion: "educacion_texto",
+    descripcion: "descripcion_profesional",
+  };
+
+  function mostrarPerfil(valor) {
+    perfil = {...valor, ubicaciones_preferidas: valor.ubicaciones_preferidas ?? [],
+      modalidades_preferidas: valor.modalidades_preferidas ?? []};
+    for (const [id, clave] of Object.entries(camposTexto)) porId(id).value = perfil[clave] ?? "";
+    porId("habilidades").value = (perfil.habilidades ?? []).join("\n");
+    porId("meses").value = perfil.experiencia_meses ?? "";
+    porId("tipo-dato").value = perfil.tipo_dato ?? "";
+    porId("revision").hidden = false;
+    porId("ranking").hidden = true;
+    porId("asistente").hidden = true;
+    porId("entrevista").hidden = true;
+    entrevistaActual = null;
+    porId("reintentar-evaluacion").hidden = true;
+    porId("cargo").focus();
+  }
+
+  porId("perfil-manual").addEventListener("click", () => {
+    mostrarPerfil({});
+    porId("estado").textContent = "Introduce al menos una habilidad que quieras declarar.";
+  });
+
+  async function pedir(url, opciones) {
+    const respuesta = await fetch(url, opciones);
+    const datos = await respuesta.json();
+    if (!respuesta.ok) {
+      const detalle = datos.detail;
+      throw new Error(typeof detalle === "string" ? detalle :
+        (Array.isArray(detalle) && detalle[0]?.msg) || "La API no pudo completar la solicitud.");
+    }
+    return datos;
+  }
+
+  async function ejecutar(formulario, mensaje, accion) {
+    document.querySelectorAll("button").forEach((b) => { b.disabled = true; });
+    formulario.setAttribute("aria-busy", "true");
+    porId("estado").textContent = mensaje;
+    try {
+      await accion();
+    } catch (error) {
+      porId("estado").textContent = error.message;
+    } finally {
+      formulario.removeAttribute("aria-busy");
+      document.querySelectorAll("button").forEach((b) => { b.disabled = false; });
+    }
+  }
+
+  porId("subida").addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const formulario = evento.currentTarget;
+    const archivo = new FormData(formulario);
+    porId("revision").hidden = true;
+    porId("ranking").hidden = true;
+    ejecutar(formulario, "Extrayendo el perfil…", async () => {
+      mostrarPerfil(await pedir("/skills", {method: "POST", body: archivo}));
+      porId("estado").textContent = "Revisa y corrige las habilidades sugeridas antes de confirmar el perfil.";
+    });
+  });
+
+  porId("perfil-preparado").addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    ejecutar(evento.currentTarget, "Revisando perfil JSON…", async () => {
+      let preparado;
+      try {
+        preparado = JSON.parse(porId("perfil-json").value);
+      } catch {
+        throw new Error("El perfil JSON no tiene un formato válido.");
+      }
+      if (!preparado || typeof preparado !== "object" || Array.isArray(preparado) ||
+          !Array.isArray(preparado.habilidades) || !preparado.habilidades.every((h) => typeof h === "string")) {
+        throw new Error("Se necesita un objeto JSON con una lista de habilidades.");
+      }
+      mostrarPerfil(preparado);
+      porId("estado").textContent = "Perfil JSON cargado. Revísalo antes de recomendar.";
+    });
+  });
+
+  porId("revision").addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const formulario = evento.currentTarget;
+    const revisado = {...perfil};
+    for (const [id, clave] of Object.entries(camposTexto)) revisado[clave] = porId(id).value.trim() || null;
+    revisado.habilidades = porId("habilidades").value.split("\n").map((h) => h.trim()).filter(Boolean);
+    revisado.experiencia_meses = porId("meses").value === "" ? null : porId("meses").valueAsNumber;
+    revisado.tipo_dato = porId("tipo-dato").value;
+    const metodo = porId("metodo").value;
+    porId("ranking").hidden = true;
+    porId("asistente").hidden = true;
+    porId("entrevista").hidden = true;
+    entrevistaActual = null;
+    porId("reintentar-evaluacion").hidden = true;
+    ejecutar(formulario, "Buscando vacantes…", async () => {
+      const ranking = await pedir("/recomendaciones?metodo=" + encodeURIComponent(metodo), {
+        method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(revisado),
+      });
+      metodoRanking = ranking.metodo;
+      perfil = {...revisado, perfil_id: ranking.perfil_id, version_perfil: ranking.version_perfil};
+      const lista = porId("resultados");
+      lista.replaceChildren();
+      for (const vacante of ranking.resultados) {
+        const item = document.createElement("li");
+        item.className = "resultado";
+        const cargo = document.createElement("strong");
+        cargo.textContent = vacante.cargo;
+        const contexto = document.createElement("p");
+        contexto.textContent = [vacante.ubicacion, vacante.modalidad.replaceAll("_", " "),
+          "Similitud " + vacante.puntaje_similitud.toFixed(3)].filter(Boolean).join(" · ");
+        item.append(cargo, contexto);
+        const seleccionar = document.createElement("button");
+        seleccionar.type = "button";
+        seleccionar.textContent = "Consultar esta vacante";
+        seleccionar.addEventListener("click", () => {
+          vacanteSeleccionada = vacante;
+          porId("vacante-seleccionada").textContent = vacante.cargo + " · " + vacante.vacante_id;
+          porId("respuesta-asistente").textContent = "";
+          porId("advertencias-asistente").replaceChildren();
+          porId("evidencias-asistente").replaceChildren();
+          porId("asistente").hidden = false;
+          porId("pregunta-asistente").focus();
+        });
+        item.append(seleccionar);
+        const practicar = document.createElement("button");
+        practicar.type = "button";
+        practicar.textContent = "Practicar entrevista";
+        practicar.addEventListener("click", () => {
+          vacanteEntrevista = vacante;
+          entrevistaActual = null;
+          porId("reintentar-evaluacion").hidden = true;
+          porId("entrevista-vacante").textContent = vacante.cargo + " · " + vacante.vacante_id;
+          porId("entrevista-estado").textContent = "Lista para generar preguntas.";
+          porId("responder-entrevista").hidden = true;
+          porId("preguntas-entrevista").replaceChildren();
+          porId("resultados-entrevista").replaceChildren();
+          porId("entrevista").hidden = false;
+          porId("cantidad-preguntas").focus();
+        });
+        item.append(practicar);
+        lista.append(item);
+      }
+      porId("ranking").hidden = false;
+      porId("estado").textContent = "Versión " + ranking.version_perfil + " · " +
+        ranking.resultados.length + " vacantes encontradas.";
+    });
+  });
+
+  porId("consulta-asistente").addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const formulario = evento.currentTarget;
+    porId("respuesta-asistente").textContent = "";
+    porId("advertencias-asistente").replaceChildren();
+    porId("evidencias-asistente").replaceChildren();
+    ejecutar(formulario, "Consultando a Qwen3…", async () => {
+      if (!perfil || !vacanteSeleccionada) throw new Error("Selecciona primero una vacante recomendada.");
+      const explicacion = await pedir("/asistente/consultar", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          perfil, vacante_id: vacanteSeleccionada.vacante_id,
+          version_vacante: vacanteSeleccionada.version_vacante,
+          metodo_recomendacion: metodoRanking,
+          pregunta: porId("pregunta-asistente").value.trim(),
+        }),
+      });
+      porId("respuesta-asistente").textContent = explicacion.respuesta;
+      const avisos = porId("advertencias-asistente");
+      avisos.replaceChildren();
+      for (const aviso of explicacion.advertencias) {
+        const item = document.createElement("li");
+        item.textContent = aviso;
+        avisos.append(item);
+      }
+      const fuentes = porId("evidencias-asistente");
+      fuentes.replaceChildren();
+      for (const evidencia of explicacion.evidencias) {
+        const item = document.createElement("li");
+        item.textContent = evidencia.origen + " · " + evidencia.campo + ": " + evidencia.valor;
+        fuentes.append(item);
+      }
+      porId("estado").textContent = explicacion.estado === "respondida" ?
+        "Explicación fundamentada disponible." : "La información disponible es insuficiente.";
+    });
+  });
+
+  function controlesVoz(datos, pregunta, bloque) {
+    const entrevistaId = datos.entrevista.entrevista_id;
+    const respuesta = datos.respuestas.find((r) => r.pregunta_id === pregunta.pregunta_id);
+    const pendiente = (datos.transcripciones ?? []).filter((v) => v.pregunta_id === pregunta.pregunta_id)
+      .findLast((v) => v.transcripcion.estado_confirmacion === "pendiente");
+    const estado = document.createElement("p");
+    estado.setAttribute("role", "status");
+    estado.textContent = respuesta ? "Respuesta de voz confirmada y registrada." :
+      pendiente ? "Transcripción provisional: revisa y confirma el texto." : "Sin grabación.";
+    bloque.append(estado);
+    if (respuesta || datos.entrevista.estado === "finalizada") {
+      const texto = document.createElement("p");
+      texto.textContent = respuesta?.texto_respuesta ?? "";
+      bloque.append(texto);
+      return;
+    }
+    if (pendiente) {
+      const etiqueta = document.createElement("label");
+      etiqueta.textContent = "Texto reconocido; corrígelo antes de confirmar";
+      const texto = document.createElement("textarea");
+      texto.value = pendiente.transcripcion.texto_transcrito;
+      texto.maxLength = 10000;
+      etiqueta.append(texto);
+      const confirmar = document.createElement("button");
+      confirmar.type = "button";
+      confirmar.textContent = "Confirmar transcripción y registrar respuesta";
+      confirmar.addEventListener("click", () => ejecutar(confirmar, "Confirmando respuesta de voz…", async () => {
+        const resultado = await pedir("/entrevistas/" + encodeURIComponent(entrevistaId) +
+          "/transcripciones/" + encodeURIComponent(pendiente.transcripcion.transcripcion_id) + "/confirmar", {
+          method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({texto_final: texto.value.trim()}),
+        });
+        grabaciones.delete(pregunta.pregunta_id);
+        mostrarEntrevista(resultado.entrevista);
+        porId("estado").textContent = "Respuesta confirmada y registrada. Puedes continuar o evaluar.";
+      }));
+      bloque.append(etiqueta, confirmar);
+      return;
+    }
+    const archivo = document.createElement("input");
+    archivo.type = "file";
+    archivo.accept = ".wav,.webm,.ogg,.mp3,.m4a,audio/*";
+    archivo.setAttribute("aria-label", "Audio para la pregunta " + pregunta.orden);
+    const grabar = document.createElement("button");
+    grabar.type = "button";
+    grabar.textContent = "Grabar con micrófono";
+    const detener = document.createElement("button");
+    detener.type = "button";
+    detener.textContent = "Detener grabación";
+    detener.hidden = true;
+    grabar.addEventListener("click", async () => {
+      try {
+        if (grabadorActual || !navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
+          throw new Error("El micrófono no está disponible. Puedes cargar un archivo de audio.");
+        }
+        const flujo = await navigator.mediaDevices.getUserMedia({audio: true});
+        const mime = ["audio/webm", "audio/ogg"].find((tipo) => MediaRecorder.isTypeSupported(tipo));
+        if (!mime) {
+          flujo.getTracks().forEach((pista) => pista.stop());
+          throw new Error("Este navegador no ofrece un formato de grabación compatible. Carga un archivo.");
+        }
+        const partes = [];
+        const grabador = new MediaRecorder(flujo, {mimeType: mime});
+        grabadorActual = grabador;
+        grabador.ondataavailable = (evento) => { if (evento.data.size) partes.push(evento.data); };
+        grabador.onstop = () => {
+          flujo.getTracks().forEach((pista) => pista.stop());
+          grabadorActual = null;
+          grabar.hidden = false;
+          detener.hidden = true;
+          grabaciones.set(pregunta.pregunta_id, new File(partes,
+            "grabacion." + (mime.includes("webm") ? "webm" : "ogg"), {type: mime}));
+          estado.textContent = "Audio grabado, pendiente de transcribir.";
+        };
+        grabador.start();
+        grabar.hidden = true;
+        detener.hidden = false;
+        estado.textContent = "Grabando… máximo 60 segundos.";
+        setTimeout(() => { if (grabador.state === "recording") grabador.stop(); }, 60000);
+      } catch (error) { estado.textContent = error.message; }
+    });
+    detener.addEventListener("click", () => { if (grabadorActual?.state === "recording") grabadorActual.stop(); });
+    const enviar = document.createElement("button");
+    enviar.type = "button";
+    enviar.textContent = "Transcribir audio";
+    enviar.addEventListener("click", () => ejecutar(enviar, "Transcribiendo audio con Whisper; puede tardar…", async () => {
+      const audio = archivo.files[0] ?? grabaciones.get(pregunta.pregunta_id);
+      if (!audio) throw new Error("Graba o selecciona un audio para esta pregunta.");
+      estado.textContent = "Transcribiendo…";
+      try {
+        const formulario = new FormData();
+        formulario.append("archivo", audio, audio.name);
+        await pedir("/entrevistas/" + encodeURIComponent(entrevistaId) +
+          "/preguntas/" + encodeURIComponent(pregunta.pregunta_id) + "/transcripciones", {
+          method: "POST", body: formulario,
+        });
+        mostrarEntrevista(await pedir("/entrevistas/" + encodeURIComponent(entrevistaId)));
+        porId("estado").textContent = "Transcripción provisional disponible. Revísala y confírmala.";
+      } catch (error) {
+        estado.textContent = "Error de transcripción: " + error.message;
+        throw error;
+      }
+    }));
+    bloque.append(archivo, grabar, detener, enviar);
+  }
+
+  function mostrarEntrevista(datos) {
+    entrevistaActual = datos;
+    const entrevista = datos.entrevista;
+    porId("entrevista-estado").textContent = "Estado: " + entrevista.estado + " · Motor: " + datos.motor;
+    const contenedor = porId("preguntas-entrevista");
+    contenedor.replaceChildren();
+    for (const pregunta of entrevista.preguntas) {
+      const bloque = document.createElement("div");
+      const titulo = document.createElement("h3");
+      titulo.textContent = pregunta.orden + ". " + pregunta.texto_pregunta;
+      const requisito = document.createElement("small");
+      requisito.textContent = "Área evaluada: " + pregunta.requisito_evaluado;
+      bloque.append(titulo, requisito);
+      if (datos.modalidad_respuesta === "voz") {
+        controlesVoz(datos, pregunta, bloque);
+      } else {
+        const campo = document.createElement("textarea");
+        campo.id = "respuesta-" + pregunta.orden;
+        campo.dataset.preguntaId = pregunta.pregunta_id;
+        campo.dataset.respuestaTexto = "1";
+        campo.maxLength = 10000;
+        campo.setAttribute("aria-label", "Respuesta a la pregunta " + pregunta.orden);
+        campo.value = datos.respuestas.find((r) => r.pregunta_id === pregunta.pregunta_id)?.texto_respuesta ?? "";
+        campo.disabled = entrevista.estado === "finalizada" || campo.value !== "";
+        bloque.append(campo);
+      }
+      contenedor.append(bloque);
+    }
+    porId("responder-entrevista").hidden = entrevista.estado === "finalizada";
+    porId("evaluar-entrevista").textContent = datos.modalidad_respuesta === "voz" ?
+      "Evaluar respuestas confirmadas" : "Guardar respuestas y evaluar";
+    const evaluadas = new Set(datos.evaluaciones.map((e) => e.respuesta_id));
+    porId("reintentar-evaluacion").hidden = entrevista.estado === "finalizada" || !datos.resumen ||
+      !datos.respuestas.some((r) => !evaluadas.has(r.respuesta_id));
+    const resultados = porId("resultados-entrevista");
+    resultados.replaceChildren();
+    for (const evaluacion of datos.evaluaciones) {
+      const pregunta = entrevista.preguntas.find((p) => p.pregunta_id === evaluacion.pregunta_id);
+      const bloque = document.createElement("div");
+      bloque.className = "resultado";
+      const titulo = document.createElement("h3");
+      titulo.textContent = "Evaluación de la pregunta " + pregunta.orden;
+      const puntajes = document.createElement("p");
+      puntajes.textContent = Object.entries(evaluacion.puntajes).map(([c, v]) => c + ": " + v + "/2").join(" · ");
+      const fortalezas = document.createElement("p");
+      fortalezas.textContent = "Fortalezas: " + (evaluacion.fortalezas.join("; ") || "Sin fortalezas registradas");
+      const omisiones = document.createElement("p");
+      omisiones.textContent = "Omisiones: " + (evaluacion.omisiones.join("; ") || "Sin omisiones registradas");
+      const mejora = document.createElement("p");
+      mejora.textContent = "Mejora: " + evaluacion.sugerencia_mejora;
+      bloque.append(titulo, puntajes, fortalezas, omisiones, mejora);
+      resultados.append(bloque);
+    }
+    if (datos.resumen) {
+      const resumen = document.createElement("div");
+      resumen.className = "resultado";
+      const titulo = document.createElement("h3");
+      titulo.textContent = "Resumen general · " + datos.resumen.respuestas_evaluadas + " respuestas evaluadas";
+      const promedios = document.createElement("p");
+      promedios.textContent = Object.entries(datos.resumen.promedio_por_criterio)
+        .map(([c, v]) => c + ": " + (v === null ? "pendiente" : v.toFixed(2) + "/2")).join(" · ");
+      const fortalezas = document.createElement("p");
+      fortalezas.textContent = "Fortalezas: " + (datos.resumen.fortalezas.join("; ") || "Sin datos");
+      const acciones = document.createElement("p");
+      acciones.textContent = "Acciones: " + (datos.resumen.acciones_mejora.join("; ") || "Sin datos");
+      resumen.append(titulo, promedios, fortalezas, acciones);
+      resultados.append(resumen);
+    }
+  }
+
+  porId("iniciar-entrevista").addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const formulario = evento.currentTarget;
+    porId("responder-entrevista").hidden = true;
+    porId("reintentar-evaluacion").hidden = true;
+    porId("preguntas-entrevista").replaceChildren();
+    porId("resultados-entrevista").replaceChildren();
+    entrevistaActual = null;
+    ejecutar(formulario, "Generando preguntas; Qwen3 puede tardar varios minutos…", async () => {
+      if (!perfil || !vacanteEntrevista) throw new Error("Selecciona una vacante recomendada.");
+      const datos = await pedir("/entrevistas", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({perfil, vacante_id: vacanteEntrevista.vacante_id,
+          version_vacante: vacanteEntrevista.version_vacante,
+          metodo_recomendacion: metodoRanking,
+          cantidad_preguntas: Number(porId("cantidad-preguntas").value), motor: porId("motor-entrevista").value,
+          modalidad_respuesta: porId("modalidad-entrevista").value}),
+      });
+      mostrarEntrevista(datos);
+      porId("estado").textContent = datos.modalidad_respuesta === "voz" ?
+        "Preguntas disponibles. Graba o carga audio, revisa y confirma cada transcripción." :
+        "Preguntas disponibles. Responde por texto.";
+    });
+  });
+
+  porId("responder-entrevista").addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const formulario = evento.currentTarget;
+    ejecutar(formulario, "Guardando respuestas…", async () => {
+      if (!entrevistaActual) throw new Error("Genera primero una entrevista.");
+      const id = entrevistaActual.entrevista.entrevista_id;
+      const respuestas = [...porId("preguntas-entrevista").querySelectorAll("textarea[data-respuesta-texto]")]
+        .filter((campo) => !campo.disabled && campo.value.trim())
+        .map((campo) => ({pregunta_id: campo.dataset.preguntaId, texto_respuesta: campo.value.trim()}));
+      if (respuestas.length) {
+        const guardada = await pedir("/entrevistas/" + encodeURIComponent(id) + "/respuestas", {
+          method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({respuestas}),
+        });
+        mostrarEntrevista(guardada);
+      }
+      porId("estado").textContent = "Evaluando respuestas; Qwen3 puede tardar varios minutos…";
+      const evaluada = await pedir("/entrevistas/" + encodeURIComponent(id) + "/evaluar", {method: "POST"});
+      mostrarEntrevista(evaluada);
+      porId("estado").textContent = evaluada.entrevista.estado === "finalizada" ?
+        "Entrevista finalizada." : "Evaluación parcial; quedan preguntas pendientes.";
+    });
+  });
+  porId("reintentar-evaluacion").addEventListener("click", (evento) => {
+    const boton = evento.currentTarget;
+    ejecutar(boton, "Reintentando evaluaciones pendientes; Qwen3 puede tardar varios minutos…", async () => {
+      if (!entrevistaActual) throw new Error("Genera primero una entrevista.");
+      const id = entrevistaActual.entrevista.entrevista_id;
+      const evaluada = await pedir("/entrevistas/" + encodeURIComponent(id) +
+        "/evaluar?reintentar_pendientes=true", {method: "POST"});
+      mostrarEntrevista(evaluada);
+      porId("estado").textContent = evaluada.entrevista.estado === "finalizada" ?
+        "Entrevista finalizada." : "Persisten evaluaciones pendientes; el reintento está limitado.";
+    });
+  });
+</script>
+</body>
+</html>

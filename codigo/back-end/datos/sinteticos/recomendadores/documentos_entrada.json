@@ -1,0 +1,40 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "documento_id": "documento_sint_001",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "Analista junior de datos con seis meses de experiencia con Python y SQL. Limpio tablas y preparo reportes de seguimiento.",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "documento_id": "documento_sint_002",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "Desarrollador backend con tres años de experiencia. Construyo servicios HTTP con Java y Spring Boot y mantengo datos en PostgreSQL.",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "documento_id": "documento_sint_003",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "Desarrollador frontend con un año y medio de experiencia. Implemento componentes React con JavaScript y TypeScript y maqueto pantallas con HTML y CSS.",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "documento_id": "documento_sint_004",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "Analista de logística con dos años de experiencia en gestión de inventarios y reposición. Uso Excel para conciliar movimientos del almacén.",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "documento_id": "documento_sint_005",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "Diseñador UX. Hago entrevistas con usuarios y convierto los hallazgos en prototipos navegables en Figma.",
+      "tipo_dato": "ficticio"
+    }
+  ]
+}

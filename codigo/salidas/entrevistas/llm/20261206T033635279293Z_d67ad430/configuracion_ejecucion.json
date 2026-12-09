@@ -1,0 +1,26 @@
+{
+  "motor": "llm",
+  "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+  "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "version_prompt_preguntas": "entrevista_preguntas_v2",
+  "version_prompt_evaluacion": "entrevista_evaluacion_v1",
+  "parametros_generacion": {
+    "temperatura": 0,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "perfil_id": "perfil_sint_001",
+  "version_perfil": 1,
+  "vacante_id": "vacante_sint_001",
+  "version_vacante": 1,
+  "errores": [
+    {
+      "etapa": "evaluacion_o_exportacion",
+      "codigo_error": "evidencia_llm_invalida",
+      "mensaje": "evidencias_criterios.pertinencia: cita vacía o demasiado larga."
+    }
+  ],
+  "limitaciones": [
+    "Las evaluaciones requieren revisión humana; no son decisiones de contratación."
+  ]
+}

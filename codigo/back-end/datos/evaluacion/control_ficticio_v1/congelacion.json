@@ -1,0 +1,77 @@
+{
+  "conjunto_evaluacion_id": "control_ficticio_v1",
+  "naturaleza": "ficticio",
+  "fase": "evaluacion_academica_controlada",
+  "version_esquema_insumos": "1.0.0",
+  "fecha_congelacion": "2026-12-07",
+  "zona_horaria": "America/Bogota",
+  "semilla_orden_catalogo": 20261207,
+  "semilla_orden_pares": 2026,
+  "criterios_inclusion": [
+    "Tres trayectorias profesionales de áreas distintas, redactadas a partir de declaraciones ficticias originales.",
+    "Cinco áreas de vacantes con cuatro ejemplos escritos por área.",
+    "Funciones cercanas, transferibles y de otros dominios, con variación léxica y sin juicios previos.",
+    "Requisitos obligatorios distinguibles de los deseables, con experiencia positiva, cero o desconocida según el caso."
+  ],
+  "conteos": {
+    "documentos_entrada": 3,
+    "perfiles": 3,
+    "vacantes": 20,
+    "pares": 60
+  },
+  "vacantes_por_area_de_construccion": {
+    "Calidad de software": 4,
+    "Monitoreo y territorio": 4,
+    "Operaciones y servicios": 4,
+    "Patrimonio y cultura": 4,
+    "Salud y alimentos": 4
+  },
+  "normalizacion_para_huella": "UTF-8 sin BOM, finales de línea LF. En una copia CRLF se convierten a LF antes del cotejo.",
+  "sha256_archivos_utf8_lf": {
+    "documentos_entrada.json": "da6a383f87885afd9665f104374b31814458de08315e2c7e2e23599ea6e08de7",
+    "perfiles.json": "f136e48a087aabf906aa04db116fc0978886d6bb212cad5a1917a4875ce8da22",
+    "vacantes.json": "ece7132dd496e220cf3deb44379966ae01eb77fe1a67bd001351164ece566180"
+  },
+  "sha256_catalogo_canonico": "d56b548a03d8d8976353b79d240563d421cfbd5b17adc53335830266e6f29899",
+  "configuracion": {
+    "tfidf": {
+      "version_modelo": "tfidf_v1",
+      "vectorizador": {
+        "analyzer": "word",
+        "token_pattern": "(?u)(?<!\\w)(?:c\\+\\+|c#|\\.net|node\\.js)(?!\\w)|\\b\\w\\w+\\b",
+        "ngram_range": [
+          1,
+          1
+        ],
+        "lowercase": true,
+        "strip_accents": null,
+        "stop_words": null,
+        "min_df": 1,
+        "max_df": 1.0,
+        "norm": "l2",
+        "use_idf": true,
+        "smooth_idf": true,
+        "sublinear_tf": false,
+        "binary": false
+      }
+    },
+    "e5": {
+      "modelo": "intfloat/multilingual-e5-base",
+      "revision": "d13f1b27baf31030b7fd040960d60d909913633f",
+      "version_modelo": "multilingual_e5_base_v1",
+      "dispositivo": "cpu",
+      "precision": "float32",
+      "dimension": 768,
+      "maximo_tokens": 512,
+      "lote": 8,
+      "hilos": 4,
+      "prefijo_perfil": "query: ",
+      "prefijo_vacante": "passage: ",
+      "normalizacion": "l2"
+    },
+    "politica_requisitos": "requisitos_v1",
+    "limite": 5,
+    "aplicar_filtros_excluyentes": false
+  },
+  "commit_base_motor": "ec4a8e976f5f73bd6739f490f3c0d889d3ddfb27"
+}

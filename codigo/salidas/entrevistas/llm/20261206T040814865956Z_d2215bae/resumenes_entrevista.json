@@ -1,0 +1,24 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "respuestas_evaluadas": 2,
+      "promedio_por_criterio": {
+        "pertinencia": 2,
+        "cobertura": 2,
+        "razonamiento": 2,
+        "claridad": 2
+      },
+      "fortalezas": [
+        "La respuesta explica un ejemplo específico en el que se usó Python para limpiar datos (identificación y eliminación de duplicados, manejo de fechas nulas) y se menciona la preparación de un reporte de seguimiento, cumpliendo con el requisito de pertinencia y cobertura. (respuesta: «En este caso sintético usé Python con pandas para limpiar una tabla de ventas: identifiqué filas duplicadas y fechas nulas, eliminé duplicados y marqué las fechas faltantes. Comparé el número de filas y revisé una muestra antes y después; documenté los cambios en un reporte de seguimiento. No afirmo que ese ejercicio haya sido trabajo real.»)",
+        "La respuesta especifica claramente la cantidad de meses de experiencia (seis meses) y describe tareas específicas en las que se aplicó Python y SQL, vinculadas al análisis de datos. (respuesta: «Durante ese período limpié tablas con Python y preparé reportes con SQL: revisé duplicados, agrupé resultados por mes y comparé totales con los datos de origen.»)"
+      ],
+      "acciones_mejora": [
+        "Aunque la respuesta menciona que el ejercicio es 'sintético', se recomienda que el candidato explique más claramente si este caso representa una situación real o si fue parte de un proyecto práctico, para fortalecer la credibilidad de su experiencia con Python en análisis de datos. (respuesta: «No afirmo que ese ejercicio haya sido trabajo real.»)",
+        "Aunque la respuesta cumple con los requisitos técnicos, se debe destacar que se trata de una afirmación ficticia, no una experiencia laboral verificada. Para una evaluación real, sería preferible que el candidato proporcionara ejemplos concretos y verificables de su experiencia en análisis de datos, en lugar de una declaración ficticia. (respuesta: «Es una afirmación ficticia creada para probar el evaluador, no una experiencia laboral verificada.»)",
+        "Revisión pendiente de: entrevista_sint_001_pregunta_02."
+      ]
+    }
+  ]
+}

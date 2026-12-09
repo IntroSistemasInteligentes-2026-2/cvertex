@@ -1,0 +1,26 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "documento_id": "documento_control_001",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "Soy técnica de instrumentación ambiental. Durante treinta meses atendí estaciones de monitoreo de cuencas, calibré sensores y tomé muestras de agua. Registro fallas y condiciones de terreno en bitácoras de campo. Con QGIS ubico los puntos visitados y preparo mapas de cobertura para el equipo.",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "documento_id": "documento_control_002",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "Trabajo con colecciones patrimoniales. Describo planos y fotografías con metadatos, digitalizo piezas frágiles y reviso la consistencia del catálogo. También preparo recorridos de mediación cultural y materiales de apoyo para grupos escolares.",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "documento_id": "documento_control_003",
+      "origen": "texto",
+      "archivo_uri": null,
+      "texto_entrada": "En dieciocho meses de trabajo en calidad de software automaticé escenarios de navegador con Playwright y TypeScript. Diseño pruebas de API y mantengo su ejecución en integración continua. Cuando aparece un fallo nuevo, reproduzco el caso mediante pruebas exploratorias y dejo pasos verificables para el equipo.",
+      "tipo_dato": "ficticio"
+    }
+  ]
+}

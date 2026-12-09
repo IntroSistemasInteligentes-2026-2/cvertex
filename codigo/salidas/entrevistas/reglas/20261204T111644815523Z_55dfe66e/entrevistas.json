@@ -1,0 +1,52 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "vacante_id": "vacante_sint_001",
+      "version_vacante": 1,
+      "estado": "finalizada",
+      "version_rubrica": "rubrica_v1",
+      "preguntas": [
+        {
+          "pregunta_id": "entrevista_sint_001_pregunta_01",
+          "orden": 1,
+          "texto_pregunta": "Para el cargo Analista de datos junior, describe cómo aplicarías la habilidad python y cómo verificarías el resultado.",
+          "requisito_evaluado": "python",
+          "rubrica": {
+            "pertinencia": "Relaciona la respuesta con la habilidad python.",
+            "cobertura": "Explica una aplicación y una forma de verificar el resultado.",
+            "razonamiento": "Justifica por qué seguiría los pasos descritos.",
+            "claridad": "Organiza la explicación de manera comprensible."
+          }
+        },
+        {
+          "pregunta_id": "entrevista_sint_001_pregunta_02",
+          "orden": 2,
+          "texto_pregunta": "Para el cargo Analista de datos junior, describe cómo aplicarías la habilidad sql y cómo verificarías el resultado.",
+          "requisito_evaluado": "sql",
+          "rubrica": {
+            "pertinencia": "Relaciona la respuesta con la habilidad sql.",
+            "cobertura": "Explica una aplicación y una forma de verificar el resultado.",
+            "razonamiento": "Justifica por qué seguiría los pasos descritos.",
+            "claridad": "Organiza la explicación de manera comprensible."
+          }
+        },
+        {
+          "pregunta_id": "entrevista_sint_001_pregunta_03",
+          "orden": 3,
+          "texto_pregunta": "Para el cargo Analista de datos junior, describe una actividad relacionada con el mínimo declarado de 6 meses de experiencia y cómo verificaste su resultado.",
+          "requisito_evaluado": "experiencia_minima_meses",
+          "rubrica": {
+            "pertinencia": "Relaciona la respuesta con el mínimo declarado de 6 meses de experiencia.",
+            "cobertura": "Explica una aplicación y una forma de verificar el resultado.",
+            "razonamiento": "Justifica por qué seguiría los pasos descritos.",
+            "claridad": "Organiza la explicación de manera comprensible."
+          }
+        }
+      ]
+    }
+  ]
+}

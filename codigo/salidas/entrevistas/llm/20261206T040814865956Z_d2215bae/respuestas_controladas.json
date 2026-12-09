@@ -1,0 +1,29 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "respuesta_id": "respuesta_sint_001",
+      "entrevista_id": "entrevista_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "texto_respuesta": "En este caso sintético usé Python con pandas para limpiar una tabla de ventas: identifiqué filas duplicadas y fechas nulas, eliminé duplicados y marqué las fechas faltantes. Comparé el número de filas y revisé una muestra antes y después; documenté los cambios en un reporte de seguimiento. No afirmo que ese ejercicio haya sido trabajo real.",
+      "origen_respuesta": "texto",
+      "transcripcion_id": null
+    },
+    {
+      "respuesta_id": "respuesta_sint_002",
+      "entrevista_id": "entrevista_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "texto_respuesta": "En este caso sintético usé SQL para preparar un reporte de ventas: seleccioné fecha y producto, filtré registros anulados y agrupé por mes y producto con SUM. Comparé los totales agregados con la tabla de origen y revisé registros de muestra para detectar diferencias antes de incluirlos en el reporte. No afirmo experiencia laboral real con ese ejercicio.",
+      "origen_respuesta": "texto",
+      "transcripcion_id": null
+    },
+    {
+      "respuesta_id": "respuesta_sint_003",
+      "entrevista_id": "entrevista_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_03",
+      "texto_respuesta": "Para este caso sintético se supone una experiencia de seis meses en análisis de datos. Durante ese período limpié tablas con Python y preparé reportes con SQL: revisé duplicados, agrupé resultados por mes y comparé totales con los datos de origen. Es una afirmación ficticia creada para probar el evaluador, no una experiencia laboral verificada.",
+      "origen_respuesta": "texto",
+      "transcripcion_id": null
+    }
+  ]
+}

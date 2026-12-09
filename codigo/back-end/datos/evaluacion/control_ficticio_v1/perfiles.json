@@ -1,0 +1,63 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "perfil_id": "perfil_control_001",
+      "version_perfil": 1,
+      "documento_id": "documento_control_001",
+      "texto_perfil": "Soy técnica de instrumentación ambiental. Durante treinta meses atendí estaciones de monitoreo de cuencas, calibré sensores y tomé muestras de agua. Registro fallas y condiciones de terreno en bitácoras de campo. Con QGIS ubico los puntos visitados y preparo mapas de cobertura para el equipo.",
+      "habilidades": [
+        "calibración de sensores",
+        "muestreo de agua",
+        "registro de campo",
+        "QGIS"
+      ],
+      "experiencia_meses": 30,
+      "ubicaciones_preferidas": [
+        "Manizales"
+      ],
+      "modalidades_preferidas": [
+        "presencial",
+        "hibrido"
+      ],
+      "tipo_dato": "ficticio"
+    },
+    {
+      "perfil_id": "perfil_control_002",
+      "version_perfil": 1,
+      "documento_id": "documento_control_002",
+      "texto_perfil": "Trabajo con colecciones patrimoniales. Describo planos y fotografías con metadatos, digitalizo piezas frágiles y reviso la consistencia del catálogo. También preparo recorridos de mediación cultural y materiales de apoyo para grupos escolares.",
+      "habilidades": [
+        "catalogación",
+        "gestión de metadatos",
+        "digitalización",
+        "mediación cultural"
+      ],
+      "experiencia_meses": null,
+      "ubicaciones_preferidas": [],
+      "modalidades_preferidas": [],
+      "tipo_dato": "ficticio"
+    },
+    {
+      "perfil_id": "perfil_control_003",
+      "version_perfil": 1,
+      "documento_id": "documento_control_003",
+      "texto_perfil": "En dieciocho meses de trabajo en calidad de software automaticé escenarios de navegador con Playwright y TypeScript. Diseño pruebas de API y mantengo su ejecución en integración continua. Cuando aparece un fallo nuevo, reproduzco el caso mediante pruebas exploratorias y dejo pasos verificables para el equipo.",
+      "habilidades": [
+        "Playwright",
+        "TypeScript",
+        "pruebas de API",
+        "integración continua",
+        "pruebas exploratorias"
+      ],
+      "experiencia_meses": 18,
+      "ubicaciones_preferidas": [
+        "Bucaramanga"
+      ],
+      "modalidades_preferidas": [
+        "remoto"
+      ],
+      "tipo_dato": "ficticio"
+    }
+  ]
+}

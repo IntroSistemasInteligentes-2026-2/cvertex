@@ -1,0 +1,211 @@
+{
+  "version_esquema": "1.0.0",
+  "casos": [
+    {
+      "caso": "sufficient",
+      "perfil": {
+        "perfil_id": "p_suf",
+        "habilidades": [
+          "Python",
+          "SQL"
+        ],
+        "educacion_texto": null,
+        "experiencia_texto": "Durante seis meses analice datos de ventas con Python y SQL.",
+        "experiencia_meses": 6,
+        "cargo_objetivo": "Analista de datos junior",
+        "categoria_perfil": null,
+        "ubicaciones_preferidas": [],
+        "modalidades_preferidas": [],
+        "tipo_dato": null,
+        "fuente_dataset": null,
+        "fila_origen": null
+      },
+      "pregunta": "Por que recomiendas esta vacante? Explica las habilidades y la experiencia.",
+      "vacante_id": "vacante_sint_001",
+      "version_vacante": 1,
+      "resultado": {
+        "version_esquema": "1.0.0",
+        "estado": "respondida",
+        "respuesta": "Se recomienda esta vacante porque el perfil cumple con los requisitos clave establecidos en la oferta. El perfil posee las habilidades requeridas: Python (evidencia_7946b20d125ee2fb80ad) y SQL (evidencia_308b9d84d301d1bfa731), que coinciden directamente con las habilidades requeridas en la vacante (evidencia_bb11d035f3c89e6e861d y evidencia_ecc52e4125f4e121a321). Además, el perfil tiene seis meses de experiencia en análisis de datos (evidencia_231b0d4e98a253857713), lo cual cumple con la experiencia mínima requerida de seis meses (evidencia_534f3da18abe27335e61). Esta experiencia se especifica en el texto del perfil: \"Durante seis meses analice datos de ventas con Python y SQL\" (evidencia_c735bd8279d7836499e2), lo que demuestra una aplicación práctica de las habilidades en el contexto de análisis de datos. La coincidencia textual entre el perfil y la vacante (puntaje TF-IDF de 0.701) y la posición 1 en el ranking indican una alta similitud en los requisitos y el enfoque del puesto (evidencia_bcc3b6f43226e3b13910 y evidencia_b2239096149bc4203074). El cargo objetivo del perfil, \"Analista de datos junior\" (evidencia_ec4b7ae2abf6cbdf54bd), coincide con el cargo solicitado en la vacante (evidencia_03a9198a53e14e744e1b), lo que refuerza la alineación entre el perfil y la posición laboral.",
+        "evidencias": [
+          {
+            "evidencia_id": "evidencia_7946b20d125ee2fb80ad",
+            "origen": "perfil",
+            "campo": "habilidades[0]",
+            "entidad_id": "p_suf",
+            "version": 1,
+            "valor": "Python"
+          },
+          {
+            "evidencia_id": "evidencia_308b9d84d301d1bfa731",
+            "origen": "perfil",
+            "campo": "habilidades[1]",
+            "entidad_id": "p_suf",
+            "version": 1,
+            "valor": "SQL"
+          },
+          {
+            "evidencia_id": "evidencia_231b0d4e98a253857713",
+            "origen": "perfil",
+            "campo": "experiencia_meses",
+            "entidad_id": "p_suf",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_c735bd8279d7836499e2",
+            "origen": "perfil",
+            "campo": "experiencia_texto",
+            "entidad_id": "p_suf",
+            "version": 1,
+            "valor": "Durante seis meses analice datos de ventas con Python y SQL."
+          },
+          {
+            "evidencia_id": "evidencia_ec4b7ae2abf6cbdf54bd",
+            "origen": "perfil",
+            "campo": "cargo_objetivo",
+            "entidad_id": "p_suf",
+            "version": 1,
+            "valor": "Analista de datos junior"
+          },
+          {
+            "evidencia_id": "evidencia_03a9198a53e14e744e1b",
+            "origen": "vacante",
+            "campo": "cargo",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "Analista de datos junior"
+          },
+          {
+            "evidencia_id": "evidencia_6adb4f37da45a60d558b",
+            "origen": "vacante",
+            "campo": "texto_vacante",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "Se requieren Python, SQL y por lo menos seis meses de experiencia en análisis de datos. Trabajo remoto."
+          },
+          {
+            "evidencia_id": "evidencia_bb11d035f3c89e6e861d",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[0]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "python"
+          },
+          {
+            "evidencia_id": "evidencia_ecc52e4125f4e121a321",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[1]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "sql"
+          },
+          {
+            "evidencia_id": "evidencia_534f3da18abe27335e61",
+            "origen": "vacante",
+            "campo": "experiencia_minima_meses",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_bcc3b6f43226e3b13910",
+            "origen": "recomendacion",
+            "campo": "puntaje_similitud",
+            "entidad_id": "ejecucion_2d18864e8f5c4dd6988f89936c069d55",
+            "version": "tfidf_v1",
+            "valor": "0.7011615816790903"
+          },
+          {
+            "evidencia_id": "evidencia_b2239096149bc4203074",
+            "origen": "recomendacion",
+            "campo": "posicion",
+            "entidad_id": "ejecucion_2d18864e8f5c4dd6988f89936c069d55",
+            "version": "tfidf_v1",
+            "valor": "1"
+          }
+        ],
+        "advertencias": [],
+        "perfil_id": "p_suf",
+        "version_perfil": 1,
+        "vacante_id": "vacante_sint_001",
+        "version_vacante": 1,
+        "ejecucion_id": "ejecucion_2d18864e8f5c4dd6988f89936c069d55",
+        "metodo_recomendacion": "tfidf",
+        "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+        "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "version_prompt": "asistente_vacantes_v5",
+        "intentos_inferencia": 1,
+        "tiempo_inferencia_segundos": 107.21511679999821
+      },
+      "salidas_brutas": [
+        "{\n  \"advertencias\": [],\n  \"estado\": \"respondida\",\n  \"evidencia_ids\": [\n    \"evidencia_7946b20d125ee2fb80ad\",\n    \"evidencia_308b9d84d301d1bfa731\",\n    \"evidencia_231b0d4e98a253857713\",\n    \"evidencia_c735bd8279d7836499e2\",\n    \"evidencia_ec4b7ae2abf6cbdf54bd\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_6adb4f37da45a60d558b\",\n    \"evidencia_bb11d035f3c89e6e861d\",\n    \"evidencia_ecc52e4125f4e121a321\",\n    \"evidencia_534f3da18abe27335e61\"\n  ],\n  \"respuesta\": \"Se recomienda esta vacante porque el perfil cumple con los requisitos clave establecidos en la oferta. El perfil posee las habilidades requeridas: Python (evidencia_7946b20d125ee2fb80ad) y SQL (evidencia_308b9d84d301d1bfa731), que coinciden directamente con las habilidades requeridas en la vacante (evidencia_bb11d035f3c89e6e861d y evidencia_ecc52e4125f4e121a321). Además, el perfil tiene seis meses de experiencia en análisis de datos (evidencia_231b0d4e98a253857713), lo cual cumple con la experiencia mínima requerida de seis meses (evidencia_534f3da18abe27335e61). Esta experiencia se especifica en el texto del perfil: \\\"Durante seis meses analice datos de ventas con Python y SQL\\\" (evidencia_c735bd8279d7836499e2), lo que demuestra una aplicación práctica de las habilidades en el contexto de análisis de datos. La coincidencia textual entre el perfil y la vacante (puntaje TF-IDF de 0.701) y la posición 1 en el ranking indican una alta similitud en los requisitos y el enfoque del puesto (evidencia_bcc3b6f43226e3b13910 y evidencia_b2239096149bc4203074). El cargo objetivo del perfil, \\\"Analista de datos junior\\\" (evidencia_ec4b7ae2abf6cbdf54bd), coincide con el cargo solicitado en la vacante (evidencia_03a9198a53e14e744e1b), lo que refuerza la alineación entre el perfil y la posición laboral.\"\n}"
+      ]
+    },
+    {
+      "caso": "missing",
+      "perfil": {
+        "perfil_id": "p_missing",
+        "habilidades": [
+          "Python",
+          "SQL"
+        ],
+        "educacion_texto": null,
+        "experiencia_texto": null,
+        "experiencia_meses": null,
+        "cargo_objetivo": "Analista de datos junior",
+        "categoria_perfil": null,
+        "ubicaciones_preferidas": [],
+        "modalidades_preferidas": [],
+        "tipo_dato": null,
+        "fuente_dataset": null,
+        "fila_origen": null
+      },
+      "pregunta": "Que experiencia de mi perfil respalda esta recomendacion?",
+      "vacante_id": "vacante_sint_001",
+      "version_vacante": 1,
+      "resultado": {
+        "version_esquema": "1.0.0",
+        "estado": "informacion_insuficiente",
+        "respuesta": "No se puede determinar qué experiencia del perfil respalda esta recomendación porque el perfil no documenta ninguna experiencia ni meses de experiencia. El requisito de al menos 6 meses de experiencia no tiene evidencia en el perfil, por lo que no se puede verificar si está cumplido, lo cual se indica en la comprobación del requisito 'experiencia_minima_meses' en el perfil.",
+        "evidencias": [
+          {
+            "evidencia_id": "evidencia_534f3da18abe27335e61",
+            "origen": "vacante",
+            "campo": "experiencia_minima_meses",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_660f412ed6d4599d6c4f",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[2]",
+            "entidad_id": "ejecucion_c9e70122bb884122a79ae64202c4b7b3",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"experiencia_minima_meses\",\"estado\":\"sin_evidencia\",\"valor_perfil\":null,\"valor_requerido\":6}"
+          }
+        ],
+        "advertencias": [
+          "El perfil no documenta experiencia ni meses de experiencia.",
+          "Se rechazó una primera salida inválida del modelo y se corrigió en un único reintento."
+        ],
+        "perfil_id": "p_missing",
+        "version_perfil": 1,
+        "vacante_id": "vacante_sint_001",
+        "version_vacante": 1,
+        "ejecucion_id": "ejecucion_c9e70122bb884122a79ae64202c4b7b3",
+        "metodo_recomendacion": "tfidf",
+        "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+        "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "version_prompt": "asistente_vacantes_v5",
+        "intentos_inferencia": 2,
+        "tiempo_inferencia_segundos": 40.997668399999384
+      },
+      "salidas_brutas": [
+        "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_660f412ed6d4599d6c4f\"\n  ],\n  \"respuesta\": \"No se puede determinar qué experiencia del perfil respalda esta recomendación porque el perfil no documenta ninguna experiencia ni meses de experiencia. El requisito de al menos 6 meses de experiencia no está cumplido por el perfil debido a la falta de evidencia sobre experiencia, lo cual se indica en el campo 'experiencia_minima_meses' de la vacante y en la comprobación correspondiente del perfil.\"\n}",
+        "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_660f412ed6d4599d6c4f\"\n  ],\n  \"respuesta\": \"No se puede determinar qué experiencia del perfil respalda esta recomendación porque el perfil no documenta ninguna experiencia ni meses de experiencia. El requisito de al menos 6 meses de experiencia no tiene evidencia en el perfil, por lo que no se puede verificar si está cumplido, lo cual se indica en la comprobación del requisito 'experiencia_minima_meses' en el perfil.\"\n}"
+      ]
+    }
+  ]
+}

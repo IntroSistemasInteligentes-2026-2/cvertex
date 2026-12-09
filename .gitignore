@@ -19,4 +19,5 @@ build/
 .DS_Store
 Thumbs.db
 .vscode/
+!codigo/.vscode/
 .idea/

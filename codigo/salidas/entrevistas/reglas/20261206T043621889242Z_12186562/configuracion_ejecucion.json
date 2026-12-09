@@ -1,0 +1,18 @@
+{
+  "motor": "reglas",
+  "modelo": null,
+  "version_modelo": null,
+  "version_prompt_preguntas": null,
+  "version_prompt_evaluacion": null,
+  "parametros_generacion": {},
+  "perfil_id": "perfil_sint_001",
+  "version_perfil": 1,
+  "vacante_id": "vacante_sint_001",
+  "version_vacante": 1,
+  "errores": [],
+  "limitaciones": [
+    "Las evaluaciones requieren revisión humana; no son decisiones de contratación."
+  ],
+  "tiempo_preguntas_segundos": 0.0,
+  "tiempo_evaluacion_segundos": 0.01
+}

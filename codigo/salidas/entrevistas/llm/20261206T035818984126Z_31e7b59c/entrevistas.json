@@ -1,0 +1,52 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "vacante_id": "vacante_sint_001",
+      "version_vacante": 1,
+      "estado": "en_curso",
+      "version_rubrica": "rubrica_v1",
+      "preguntas": [
+        {
+          "orden": 1,
+          "pregunta_id": "entrevista_sint_001_pregunta_01",
+          "requisito_evaluado": "python",
+          "rubrica": {
+            "claridad": "La pregunta debe estar clara y directa, sin ambigüedades, y debe exigir que el candidato explique su experiencia con Python en el contexto de limpieza de datos o preparación de reportes.",
+            "cobertura": "Se debe evaluar si el candidato menciona específicamente cómo ha usado Python para limpiar datos o generar reportes, sin suponer herramientas o proyectos adicionales.",
+            "pertinencia": "La respuesta debe estar directamente relacionada con el uso de Python en el análisis de datos, como limpieza de tablas o generación de reportes de seguimiento.",
+            "razonamiento": "Si el candidato no menciona Python en relación con tareas de limpieza o reportes, su respuesta no cumple con el requisito evaluado de Python en el perfil."
+          },
+          "texto_pregunta": "¿Puedes explicar un ejemplo específico en el que usaste Python para limpiar datos o preparar un reporte de seguimiento?"
+        },
+        {
+          "orden": 2,
+          "pregunta_id": "entrevista_sint_001_pregunta_02",
+          "requisito_evaluado": "sql",
+          "rubrica": {
+            "claridad": "La pregunta debe ser directa y enfocada en el uso de SQL, sin introducir otros lenguajes o tareas no mencionadas en el perfil.",
+            "cobertura": "Se debe evaluar si el candidato describe cómo ha utilizado SQL para limpiar tablas o preparar reportes, sin asumir conocimientos adicionales.",
+            "pertinencia": "La respuesta debe estar vinculada a tareas de limpieza de tablas o elaboración de reportes de seguimiento, como se especifica en el texto del perfil.",
+            "razonamiento": "Si el candidato no menciona SQL en el contexto de limpieza de tablas o reportes, su respuesta no cumple con el requisito evaluado de SQL."
+          },
+          "texto_pregunta": "¿Puedes dar un ejemplo en el que usaste SQL para limpiar una tabla o preparar un reporte de seguimiento?"
+        },
+        {
+          "orden": 3,
+          "pregunta_id": "entrevista_sint_001_pregunta_03",
+          "requisito_evaluado": "experiencia_minima_meses",
+          "rubrica": {
+            "claridad": "La pregunta debe explicitar claramente la necesidad de seis meses de experiencia, y debe pedir que el candidato comunique su experiencia en análisis de datos.",
+            "cobertura": "Se debe evaluar si el candidato menciona explícitamente que tiene al menos seis meses de experiencia en análisis de datos, como se requiere en la vacante.",
+            "pertinencia": "La respuesta debe confirmar que el candidato ha tenido al menos seis meses de experiencia en tareas de análisis de datos, como limpieza de tablas o preparación de reportes.",
+            "razonamiento": "Si el candidato no indica que tiene al menos seis meses de experiencia en análisis de datos, su respuesta no cumple con el requisito evaluado de experiencia mínima."
+          },
+          "texto_pregunta": "¿Puedes indicar cuántos meses de experiencia tienes en análisis de datos, y cómo se relaciona con tareas como limpiar tablas o preparar reportes de seguimiento?"
+        }
+      ]
+    }
+  ]
+}

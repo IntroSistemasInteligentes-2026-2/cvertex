@@ -1,0 +1,324 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "vacante_id": "vacante_control_001",
+      "version_vacante": 1,
+      "cargo": "Analista de calidad de portal de pagos",
+      "texto_vacante": "Automatiza recorridos de compra y verifica respuestas del servicio de pagos antes de cada despliegue. Se exigen Playwright, TypeScript y pruebas de API, con 12 meses de experiencia. Las pruebas exploratorias son deseables.",
+      "habilidades_requeridas": [
+        "Playwright",
+        "TypeScript",
+        "pruebas de API"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": null,
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_002",
+      "version_vacante": 1,
+      "cargo": "Operario de mantenimiento de redes urbanas",
+      "texto_vacante": "Hace inspecciones de tuberías, registra averías y ejecuta reparaciones bajo supervisión. Se exigen reparación de tuberías y seguridad en espacios confinados, con 12 meses de experiencia. Se admiten reportes manuales o digitales.",
+      "habilidades_requeridas": [
+        "reparación de tuberías",
+        "seguridad en espacios confinados"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": "Manizales",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_003",
+      "version_vacante": 1,
+      "cargo": "Operador de digitalización de prensa",
+      "texto_vacante": "Escanea periódicos, verifica el texto reconocido y corrige metadatos antes de publicar el inventario de consulta. Se exigen digitalización, gestión de metadatos y control de OCR, además de 12 meses de experiencia.",
+      "habilidades_requeridas": [
+        "digitalización",
+        "gestión de metadatos",
+        "control de OCR"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": null,
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_004",
+      "version_vacante": 1,
+      "cargo": "Especialista en pruebas de rendimiento",
+      "texto_vacante": "Diseña pruebas de carga de servicios, interpreta latencias y mantiene tableros para diagnosticar saturación. Se exigen JMeter, Grafana y 30 meses de experiencia. Se valora la integración continua.",
+      "habilidades_requeridas": [
+        "JMeter",
+        "Grafana"
+      ],
+      "experiencia_minima_meses": 30,
+      "ubicacion": null,
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_005",
+      "version_vacante": 1,
+      "cargo": "Auxiliar de panel sensorial",
+      "texto_vacante": "Prepara porciones, organiza sesiones de degustación controlada y registra respuestas en formularios. Se exige aplicar protocolos de análisis sensorial. Se acepta primer empleo. Se valora saber preparar hojas de resultados.",
+      "habilidades_requeridas": [
+        "protocolos de análisis sensorial"
+      ],
+      "experiencia_minima_meses": 0,
+      "ubicacion": "Pereira",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_006",
+      "version_vacante": 1,
+      "cargo": "Facilitador de lectura comunitaria",
+      "texto_vacante": "Organiza sesiones de lectura en bibliotecas móviles y adapta materiales para grupos de distintas edades. Se exige experiencia práctica en mediación cultural, sin un umbral en meses. Se valora el trabajo con bibliotecas rurales.",
+      "habilidades_requeridas": [
+        "mediación cultural"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": "Ibagué",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_007",
+      "version_vacante": 1,
+      "cargo": "Gestor de trazabilidad clínica",
+      "texto_vacante": "Concilia registros de ingreso y traslado de muestras en una unidad diagnóstica. Se exigen trazabilidad clínica y manejo de registros sanitarios, con al menos 24 meses de experiencia. Se valora el trabajo con inventarios biológicos.",
+      "habilidades_requeridas": [
+        "trazabilidad clínica",
+        "manejo de registros sanitarios"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "Bucaramanga",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_008",
+      "version_vacante": 1,
+      "cargo": "Técnico de instrumentación para bombeo",
+      "texto_vacante": "Verifica transmisores y mide el comportamiento de equipos de bombeo en una planta. Se exigen calibración de sensores, lectura de planos eléctricos y 36 meses de experiencia. Se aprecia familiaridad con PLC.",
+      "habilidades_requeridas": [
+        "calibración de sensores",
+        "lectura de planos eléctricos"
+      ],
+      "experiencia_minima_meses": 36,
+      "ubicacion": "Palmira",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_009",
+      "version_vacante": 1,
+      "cargo": "Técnico de preservación audiovisual",
+      "texto_vacante": "Transfiere grabaciones a formatos de acceso y verifica su integridad tras la migración. Se exigen digitalización, conservación audiovisual y 36 meses de experiencia. La descripción archivística es deseable.",
+      "habilidades_requeridas": [
+        "digitalización",
+        "conservación audiovisual"
+      ],
+      "experiencia_minima_meses": 36,
+      "ubicacion": "Bogotá",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_010",
+      "version_vacante": 1,
+      "cargo": "Ingeniero de verificación de integraciones",
+      "texto_vacante": "Construye controles automáticos para intercambios entre servicios y revisa las ejecuciones en el sistema de compilación. Se exigen pruebas de API, integración continua y 18 meses de experiencia. Se valora la experiencia con contratos de servicios.",
+      "habilidades_requeridas": [
+        "pruebas de API",
+        "integración continua"
+      ],
+      "experiencia_minima_meses": 18,
+      "ubicacion": "Bucaramanga",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_011",
+      "version_vacante": 1,
+      "cargo": "Técnico de inocuidad alimentaria",
+      "texto_vacante": "Realiza controles microbiológicos en una línea de envasado y documenta hallazgos de higiene. Se exigen muestreo microbiológico, procedimientos HACCP y 18 meses de experiencia. La inducción incluye el registro de desviaciones.",
+      "habilidades_requeridas": [
+        "muestreo microbiológico",
+        "procedimientos HACCP"
+      ],
+      "experiencia_minima_meses": 18,
+      "ubicacion": "Palmira",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_012",
+      "version_vacante": 1,
+      "cargo": "Técnico de estaciones hidrometeorológicas",
+      "texto_vacante": "Realiza visitas a estaciones de río, comprueba sondas de nivel y documenta el mantenimiento en bitácoras. Se exigen calibración de sensores y registro de campo, con al menos 24 meses de experiencia. Se valora la interpretación de alertas.",
+      "habilidades_requeridas": [
+        "calibración de sensores",
+        "registro de campo"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "Manizales",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_013",
+      "version_vacante": 1,
+      "cargo": "Auxiliar de toma de muestras fluviales",
+      "texto_vacante": "Recoge agua en puntos de control, rotula recipientes y entrega las muestras al laboratorio. Se exige saber realizar muestreo de agua. Se acepta primer empleo y no se exige experiencia previa. La cadena de custodia se aprende durante la inducción.",
+      "habilidades_requeridas": [
+        "muestreo de agua"
+      ],
+      "experiencia_minima_meses": 0,
+      "ubicacion": "Pereira",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_014",
+      "version_vacante": 1,
+      "cargo": "Documentalista de biobanco",
+      "texto_vacante": "Revisa fichas de especímenes y controla que el identificador se conserve entre el registro y la cámara de almacenamiento. Se exigen gestión de metadatos y custodia de muestras biológicas. No se publica un mínimo de experiencia.",
+      "habilidades_requeridas": [
+        "gestión de metadatos",
+        "custodia de muestras biológicas"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": "Bogotá",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_015",
+      "version_vacante": 1,
+      "cargo": "Analista de conciliación de facturación",
+      "texto_vacante": "Contrasta órdenes de servicio con facturas y registra diferencias para el cierre mensual. Se exigen conciliación contable y hojas de cálculo, con al menos 24 meses de experiencia. Es deseable conocer herramientas de visualización.",
+      "habilidades_requeridas": [
+        "conciliación contable",
+        "hojas de cálculo"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": null,
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_016",
+      "version_vacante": 1,
+      "cargo": "Evaluador de accesibilidad en quioscos",
+      "texto_vacante": "Reproduce fallas de navegación con teclado, lectores de pantalla y ampliación de interfaz. Se exigen pruebas exploratorias y evaluación WCAG. Playwright es deseable. La convocatoria no especifica un mínimo de experiencia.",
+      "habilidades_requeridas": [
+        "pruebas exploratorias",
+        "evaluación WCAG"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": "Cali",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_017",
+      "version_vacante": 1,
+      "cargo": "Facilitador de formación comunitaria",
+      "texto_vacante": "Organiza simulacros con brigadas escolares y prepara materiales sobre emergencias. Se exigen facilitación de grupos y primeros auxilios. No se exige experiencia previa. Se valora la producción de materiales educativos.",
+      "habilidades_requeridas": [
+        "facilitación de grupos",
+        "primeros auxilios"
+      ],
+      "experiencia_minima_meses": 0,
+      "ubicacion": "Ibagué",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_018",
+      "version_vacante": 1,
+      "cargo": "Agente de soporte de aplicaciones",
+      "texto_vacante": "Atiende incidentes de usuarios, documenta pasos para reproducir fallos y escala los casos al área técnica. Se exigen gestión de incidentes y atención a usuarios. Se valoran las pruebas exploratorias. La vacante deja el mínimo de experiencia sin especificar.",
+      "habilidades_requeridas": [
+        "gestión de incidentes",
+        "atención a usuarios"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": null,
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_019",
+      "version_vacante": 1,
+      "cargo": "Auxiliar cartográfico para planeación ribereña",
+      "texto_vacante": "Mantiene capas de uso del suelo y prepara mapas de zonas inundables a partir de levantamientos previos. Es obligatorio manejar QGIS. La teledetección es deseable. La convocatoria deja abierta la antigüedad profesional.",
+      "habilidades_requeridas": [
+        "QGIS"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": null,
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_control_020",
+      "version_vacante": 1,
+      "cargo": "Asistente de documentación de colecciones",
+      "texto_vacante": "Recibe fotografías y planos, verifica altas en el inventario y organiza la consulta de piezas digitalizadas. Se exigen catalogación, gestión de metadatos y digitalización. La convocatoria no fija una duración mínima de experiencia.",
+      "habilidades_requeridas": [
+        "catalogación",
+        "gestión de metadatos",
+        "digitalización"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": "Tunja",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-07",
+      "tipo_dato": "ficticio"
+    }
+  ]
+}

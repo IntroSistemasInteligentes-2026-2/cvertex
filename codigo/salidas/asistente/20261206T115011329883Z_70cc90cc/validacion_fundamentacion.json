@@ -1,0 +1,65 @@
+{
+  "version_esquema": "1.0.0",
+  "casos": [
+    {
+      "caso": "suficiente",
+      "perfil": {
+        "perfil_id": "validacion_06_suficiente",
+        "habilidades": [
+          "Python",
+          "SQL"
+        ],
+        "educacion_texto": null,
+        "experiencia_texto": "Durante seis meses analice datos de ventas con Python y SQL.",
+        "experiencia_meses": 6,
+        "cargo_objetivo": "Analista de datos junior",
+        "categoria_perfil": null,
+        "ubicaciones_preferidas": [],
+        "modalidades_preferidas": [],
+        "tipo_dato": null,
+        "fuente_dataset": null,
+        "fila_origen": null
+      },
+      "vacante_id": "vacante_sint_001",
+      "pregunta": "Que habilidades y experiencia cumplen los requisitos de esta vacante?",
+      "error": {
+        "tipo": "InferenciaAsistenteInvalida",
+        "detalle": "La respuesta menciona un ID de evidencia inexistente."
+      },
+      "salidas_brutas": [
+        "{\n  \"advertencias\": [],\n  \"estado\": \"respondida\",\n  \"evidencia_ids\": [\n    \"evidencia_92ed4932a0c0d6742c2b\",\n    \"evidencia_b108747282ff0cd4b8a3\",\n    \"evidencia_8a17b690a5254beb048b\",\n    \"evidencia_897902a9b34326e787da\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_bb11d035f3c89e6e861d\",\n    \"evidencia_ecc52e4125f4e121a321\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_1f615e2d29d90d7a35ef\",\n    \"evidencia_6bf165daac4056db933d\",\n    \"evidencia_69f9faf4b08a84fabaa5\"\n  ],\n  \"respuesta\": \"El perfil cumple los requisitos de habilidades y experiencia de la vacante. En cuanto a habilidades, el perfil indica que domina Python y SQL, lo cual coincide con las habilidades requeridas por la vacante (Python y SQL), según las comprobaciones del ranking de recomendación (evidencia_id: evidencia_1f615e2d29d90d7a35ef, evidencia_6bf165daac4056db933d). En cuanto a experiencia, el perfil tiene 6 meses de experiencia, lo que cumple con la experiencia mínima requerida de 6 meses por la vacante (evidencia_id: evidencia_69f9faf4b08a84fabaa5). Esta coincidencia se basa en la comparación directa entre el valor del perfil y el requerido en cada requisito, verificada por el ranking de recomendación.\"\n}",
+        "{\n  \"advertencias\": [],\n  \"estado\": \"respondida\",\n  \"evidencia_ids\": [\n    \"evidencia_92ed4932a0c0d6742c2b\",\n    \"evidencia_b108747282ff0cd4b8a3\",\n    \"evidencia_8a17b690a5254beb048b\",\n    \"evidencia_897902a9b34326e787da\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_bb11d035f3c89e6e861d\",\n    \"evidencia_ecc52e4125f4e121a321\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_1f615e2d29d90d7a35ef\",\n    \"evidencia_6bf165daac4056db933d\",\n    \"evidencia_69f9faf4b08a84fabaa5\"\n  ],\n  \"respuesta\": \"El perfil cumple los requisitos de habilidades y experiencia de la vacante. En cuanto a habilidades, el perfil indica que domina Python y SQL, lo cual coincide con las habilidades requeridas por la vacante (Python y SQL), según las comprobaciones del ranking de recomendación (evidencia_id: evidencia_1f615e2d29d90d7a35ef, evidencia_6bf165daac4056db933d). En cuanto a experiencia, el perfil tiene 6 meses de experiencia, lo que cumple con la experiencia mínima requerida de 6 meses por la vacante (evidencia_id: evidencia_69f9faf4b08a84fabaa5). Esta coincidencia se basa en la comparación directa entre el valor del perfil y el requerido en cada requisito, verificada por el ranking de recomendación.\"\n}"
+      ]
+    },
+    {
+      "caso": "insuficiente",
+      "perfil": {
+        "perfil_id": "validacion_06_insuficiente",
+        "habilidades": [
+          "Python",
+          "SQL"
+        ],
+        "educacion_texto": null,
+        "experiencia_texto": null,
+        "experiencia_meses": null,
+        "cargo_objetivo": "Analista de datos junior",
+        "categoria_perfil": null,
+        "ubicaciones_preferidas": [],
+        "modalidades_preferidas": [],
+        "tipo_dato": null,
+        "fuente_dataset": null,
+        "fila_origen": null
+      },
+      "vacante_id": "vacante_sint_001",
+      "pregunta": "Que experiencia demuestra mi perfil para esta vacante?",
+      "error": {
+        "tipo": "InferenciaAsistenteInvalida",
+        "detalle": "La conclusión sobre experiencia contradice su comprobación sin_evidencia."
+      },
+      "salidas_brutas": [
+        "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_a47202689fc27a56ea18\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_c9eba3dfdb43a94ebadd\"\n  ],\n  \"respuesta\": \"El perfil no documenta experiencia ni meses de experiencia, por lo que no se puede verificar si cumple con la experiencia mínima requerida de 6 meses. Esta información falta en el perfil y no está disponible para comprobar el cumplimiento del requisito de experiencia mínima.\"\n}",
+        "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_a47202689fc27a56ea18\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_c9eba3dfdb43a94ebadd\"\n  ],\n  \"respuesta\": \"No se puede verificar la experiencia del perfil porque el perfil no documenta ni meses de experiencia ni detalles específicos sobre áreas, tecnologías o tareas. El requisito de experiencia mínima de 6 meses no está cumplido por falta de evidencia en el perfil.\"\n}"
+      ]
+    }
+  ]
+}

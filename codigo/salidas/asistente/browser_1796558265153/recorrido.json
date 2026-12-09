@@ -1,0 +1,35 @@
+{
+  "selected": "Analista de datos junior · vacante_sint_001",
+  "good": {
+    "status": "Explicación fundamentada disponible.",
+    "answer": "Las habilidades que coinciden con los requisitos son 'python' y 'sql'. Esta coincidencia se verifica en las comprobaciones del ranking de recomendación, donde se indica que el perfil cumple el requisito de habilidad 'python' (evidencia_dcc52dc5984c072c5d17) y 'sql' (evidencia_10c53788bf6cc5483819). Los valores de las habilidades en el perfil (evidencia_8bf97a4f5196d231f4a5 y evidencia_0c31fd5716e8e060f8dc) coinciden exactamente con los requeridos en la vacante (evidencia_bb11d035f3c89e6e861d y evidencia_ecc52e4125f4e121a321).",
+    "sources": [
+      "perfil · habilidades[0]: Python",
+      "perfil · habilidades[1]: SQL",
+      "vacante · habilidades_requeridas[0]: python",
+      "vacante · habilidades_requeridas[1]: sql",
+      "recomendacion · comprobaciones_requisitos[0]: {\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"python\",\"valor_requerido\":\"python\"}",
+      "recomendacion · comprobaciones_requisitos[1]: {\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"sql\",\"valor_requerido\":\"sql\"}"
+    ],
+    "warnings": [],
+    "ranking": true,
+    "selected": "Analista de datos junior · vacante_sint_001"
+  },
+  "insufficient": {
+    "status": "La información disponible es insuficiente.",
+    "answer": "El perfil no documenta experiencia ni meses de experiencia, por lo que no se puede verificar la duración específica de experiencia en áreas, tecnologías o tareas concretas. El requisito de experiencia mínima de 6 meses no puede ser comprobado porque el perfil no proporciona información sobre experiencia ni meses de experiencia. Esta falta de información se evidencia en el campo 'experiencia' del perfil, que está vacío, y en la comprobación de requisito 'experiencia_minima_meses' que indica 'sin_evidencia'.",
+    "sources": [
+      "perfil · cargo_objetivo: Analista de datos junior",
+      "vacante · cargo: Analista de datos junior",
+      "vacante · experiencia_minima_meses: 6",
+      "recomendacion · comprobaciones_requisitos[2]: {\"requisito\":\"experiencia_minima_meses\",\"estado\":\"sin_evidencia\",\"valor_perfil\":null,\"valor_requerido\":6}"
+    ],
+    "warnings": [
+      "El perfil no documenta experiencia ni meses de experiencia.",
+      "Se rechazó una primera salida inválida del modelo y se corrigió en un único reintento."
+    ],
+    "ranking": true,
+    "selected": "Analista de datos junior · vacante_sint_001"
+  },
+  "invalid_status": "String should have at most 500 characters"
+}

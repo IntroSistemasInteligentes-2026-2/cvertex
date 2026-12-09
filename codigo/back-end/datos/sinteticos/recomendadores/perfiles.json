@@ -1,0 +1,100 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "documento_id": "documento_sint_001",
+      "texto_perfil": "Analista junior de datos con seis meses de experiencia con Python y SQL. Limpio tablas y preparo reportes de seguimiento.",
+      "habilidades": [
+        "python",
+        "sql"
+      ],
+      "experiencia_meses": 6,
+      "ubicaciones_preferidas": [
+        "bogota"
+      ],
+      "modalidades_preferidas": [
+        "remoto",
+        "hibrido"
+      ],
+      "tipo_dato": "ficticio"
+    },
+    {
+      "perfil_id": "perfil_sint_002",
+      "version_perfil": 1,
+      "documento_id": "documento_sint_002",
+      "texto_perfil": "Desarrollador backend con tres años de experiencia. Construyo servicios HTTP con Java y Spring Boot y mantengo datos en PostgreSQL.",
+      "habilidades": [
+        "java",
+        "spring_boot",
+        "postgresql"
+      ],
+      "experiencia_meses": 36,
+      "ubicaciones_preferidas": [
+        "medellin"
+      ],
+      "modalidades_preferidas": [
+        "hibrido",
+        "presencial"
+      ],
+      "tipo_dato": "ficticio"
+    },
+    {
+      "perfil_id": "perfil_sint_003",
+      "version_perfil": 1,
+      "documento_id": "documento_sint_003",
+      "texto_perfil": "Desarrollador frontend con un año y medio de experiencia. Implemento componentes React con JavaScript y TypeScript y maqueto pantallas con HTML y CSS.",
+      "habilidades": [
+        "javascript",
+        "typescript",
+        "react",
+        "html",
+        "css"
+      ],
+      "experiencia_meses": 18,
+      "ubicaciones_preferidas": [
+        "cali"
+      ],
+      "modalidades_preferidas": [
+        "remoto"
+      ],
+      "tipo_dato": "ficticio"
+    },
+    {
+      "perfil_id": "perfil_sint_004",
+      "version_perfil": 1,
+      "documento_id": "documento_sint_004",
+      "texto_perfil": "Analista de logística con dos años de experiencia en gestión de inventarios y reposición. Uso Excel para conciliar movimientos del almacén.",
+      "habilidades": [
+        "excel",
+        "gestion_de_inventarios",
+        "reposicion"
+      ],
+      "experiencia_meses": 24,
+      "ubicaciones_preferidas": [
+        "barranquilla"
+      ],
+      "modalidades_preferidas": [
+        "presencial",
+        "hibrido"
+      ],
+      "tipo_dato": "ficticio"
+    },
+    {
+      "perfil_id": "perfil_sint_005",
+      "version_perfil": 1,
+      "documento_id": "documento_sint_005",
+      "texto_perfil": "Diseñador UX. Hago entrevistas con usuarios y convierto los hallazgos en prototipos navegables en Figma.",
+      "habilidades": [
+        "figma",
+        "entrevistas_con_usuarios",
+        "prototipado"
+      ],
+      "experiencia_meses": null,
+      "ubicaciones_preferidas": [],
+      "modalidades_preferidas": [],
+      "tipo_dato": "ficticio"
+    }
+  ]
+}

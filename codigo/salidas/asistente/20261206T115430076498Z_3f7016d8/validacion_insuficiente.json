@@ -1,0 +1,30 @@
+{
+  "caso": "insuficiente",
+  "perfil": {
+    "perfil_id": "validacion_06_insuficiente",
+    "habilidades": [
+      "Python",
+      "SQL"
+    ],
+    "educacion_texto": null,
+    "experiencia_texto": null,
+    "experiencia_meses": null,
+    "cargo_objetivo": "Analista de datos junior",
+    "categoria_perfil": null,
+    "ubicaciones_preferidas": [],
+    "modalidades_preferidas": [],
+    "tipo_dato": null,
+    "fuente_dataset": null,
+    "fila_origen": null
+  },
+  "vacante_id": "vacante_sint_001",
+  "pregunta": "Que experiencia demuestra mi perfil para esta vacante?",
+  "error": {
+    "tipo": "InferenciaAsistenteInvalida",
+    "detalle": "Qwen3 atribuyó un área de experiencia no documentada."
+  },
+  "salidas_brutas": [
+    "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia. No se puede verificar la duración específica de experiencia en áreas, tecnologías o tareas concretas.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_a47202689fc27a56ea18\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_81d38f7145702280b8f6\"\n  ],\n  \"respuesta\": \"El perfil no documenta experiencia ni meses de experiencia, por lo que no se puede verificar la duración específica de experiencia en áreas, tecnologías o tareas concretas. El requisito de experiencia mínima de 6 meses no está cumplido porque el perfil no proporciona información sobre experiencia en meses. Esta falta de información se evidencia en el campo 'experiencia' del perfil, que no está presente en el perfil, y en la comprobación de requisito 'experiencia_minima_meses' que indica 'sin_evidencia'.\"\n}",
+    "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia. No se puede verificar la duración específica de experiencia en áreas, tecnologías o tareas concretas.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_a47202689fc27a56ea18\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_81d38f7145702280b8f6\"\n  ],\n  \"respuesta\": \"El perfil no documenta experiencia ni meses de experiencia, por lo que no se puede verificar la duración específica de experiencia en áreas, tecnologías o tareas concretas. El requisito de experiencia mínima de 6 meses no puede ser comprobado porque el perfil no proporciona información sobre experiencia en meses. Esta situación se evidencia en la comprobación de requisito 'experiencia_minima_meses' que indica 'sin_evidencia'.\"\n}"
+  ]
+}

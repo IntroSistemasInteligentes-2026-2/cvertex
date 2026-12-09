@@ -1,0 +1,59 @@
+# Incremento 08B · Qué falta para usar la muestra histórica
+
+Se revisaron los 10 perfiles y las 40 vacantes ya seleccionados. Los 50 se localizaron en una revisión pública del conjunto. Hoy hay **0 registros listos para ejecutar**. Los 50 siguen siendo candidatos a revisión y el número recuperable depende de la evidencia y las decisiones humanas. El [método de preselección](incremento_08b_muestra_externa.md) conserva la semilla, el cribado y las exclusiones originales.
+
+## Qué quedó comprobado sobre la fuente
+
+- La revisión pública `d6efc3766f2fc8385f877fc626b559165c8f574f` contiene `cv.csv` con 9.544 perfiles, `job.csv` con 1.167 anuncios y `matches.csv` con 122.560 asociaciones. `cv.csv` incluye texto de currículo, habilidades extraídas, área y cargo inferido o declarado. `job.csv` incluye título, descripción, texto procesado y requisitos extraídos. Ambos incluyen estimaciones de experiencia y vectores precomputados. [Ficha pública del conjunto](https://huggingface.co/datasets/Shresth786/job-resume-matching)
+- La API de Hugging Face fecha la creación y la última modificación del repositorio el 8 de noviembre de 2026. La ficha y los encabezados de los tres CSV carecen de fechas de extracción o consulta de cada anuncio. Tampoco identifican las fuentes primarias de los currículos o anuncios. `source_row` remite a una fila anterior en la cadena. La ficha deja sin identificar ese archivo primario. [Metadatos del repositorio](https://huggingface.co/api/datasets/Shresth786/job-resume-matching) · [Esquema y limitaciones de la fuente](https://huggingface.co/datasets/Shresth786/job-resume-matching#data-structure)
+- El metadato `mit` declara una licencia. El repositorio carece de un archivo `LICENSE` separado y la sección de permisos de la ficha conserva una nota pendiente. MIT permite reutilizar material cubierto por el permiso cuando se conservan los avisos correspondientes. Para este conjunto falta acreditar qué material cubre la declaración y el permiso de uso y distribución de los textos de terceros y de la información personal. [Ficha y sección de licencia](https://huggingface.co/datasets/Shresth786/job-resume-matching#license) · [Texto de MIT](https://opensource.org/license/mit)
+- `matches.csv` une `candidate_id` con `job_id` y contiene asociaciones positivas con niveles, puntajes compuestos y posiciones. El esquema y la ficha carecen de anotadores, rúbrica, adjudicación y registro de juicios humanos. La documentación presenta esos valores como señales de compatibilidad. Se excluyen de la selección, del etiquetado ciego y de la verdad de referencia. [Esquema de asociaciones y notas de calidad](https://huggingface.co/datasets/Shresth786/job-resume-matching#data-structure)
+
+### Cómo repetir la correspondencia
+
+El manifiesto privado vincula cada ID CVertex con el hash del JSON de origen, el índice en ese JSON, la clave original y la versión. Primero se coteja la fila local contra ese manifiesto. En la revisión pública fijada se cruza el ID de perfil con `cv.csv.candidate_id` y se contrasta `fila_origen` con `source_row`. Para vacantes se cruza con `job.csv.job_id`. La revisión local comparó **10/10 perfiles** en fila, cargo objetivo, categoría y texto, y **40/40 vacantes** en cargo, categoría, descripción y texto procesado, tras compactar espacios. Los 50 valores locales de meses coincidieron con el redondeo de la estimación pública en años multiplicada por 12. La coincidencia identifica la copia histórica y explica el valor estructurado. La experiencia sigue siendo una estimación pendiente de validación.
+
+El cotejo usó rangos de bytes para localizar los 10 perfiles en el CSV público y conservó en memoria solo las filas de vacantes solicitadas tras leer su CSV. El informe privado registra la revisión, las comprobaciones y el momento de esta consulta de verificación. Los textos descargados quedaron fuera de los artefactos. [Ficha de la revisión pública](https://huggingface.co/datasets/Shresth786/job-resume-matching)
+
+## Resumen por campo e incidencia
+
+| Campo o incidencia | Perfiles | Vacantes | Decisión o vía de resolución |
+| --- | ---: | ---: | --- |
+| ID y versión trazables | 10 | 40 | Conservar la versión local y el ID determinista ya asignado. El manifiesto resuelve el vínculo con el CSV. |
+| `tipo_dato` con valor `dataset` | 10 | 40 | Campo obligatorio. Se necesita evidencia de que cada registro es real o ficticio, o documentación de origen aplicable al lote entero. |
+| `documento_id` ausente | 10 | — | Tras autorizar un texto de entrada depurado, crear su registro `origen: "texto"` y su ID estable, luego validar la referencia. La fila del CSV es evidencia de trazabilidad local. |
+| `fecha_consulta` ausente | — | 40 | Campo obligatorio. Hace falta una consulta acreditada a la fuente aceptada. La fecha de publicación del dataset queda fuera de este campo. |
+| `fuente_url` ausente | — | 40 | Obligatoria si la vacante es real. En 4 anuncios aparecen enlaces a sitios raíz en el texto, sin una URL identificada del anuncio. |
+| Texto y habilidades en el borrador | 10 | 40 | El contenido está disponible en el archivo histórico. Los títulos y descripciones de vacante se pueden mapear tras revisar uso y privacidad. En perfiles se confirma atribución antes de componer el texto. En vacantes se confirma el alcance obligatorio antes de usar la lista extraída. |
+| Experiencia desconocida válida | 10 | 40 | Conservar `null` mientras falte evidencia. Los 10 perfiles tienen estimaciones positivas sin periodos. De las 40 vacantes, 4 traen cero estimado y 9 alcanzan el umbral de experiencia atípica del diagnóstico. Los meses verificados pueden incorporarse después. |
+| Preferencias, modalidad y ubicación | 10 | 40 | Listas vacías para preferencias no declaradas. En las vacantes se conserva modalidad `no_especificado` y ubicación `null`. |
+| Permisos y privacidad pendientes | 10 | 40 | Revisar la autorización y el texto que se piensa compartir. Los patrones de contacto y posibles direcciones no registraron coincidencias en estos 50. La revisión manual de identificadores sigue pendiente. |
+
+`habilidades` y `habilidades_requeridas` son listas obligatorias cuya estructura admite `[]`. Tras revisar la evidencia, una lista vacía puede representar que no se confirmó ningún elemento. El expediente privado debe conservar esa distinción para interpretar la política de requisitos. `texto_perfil`, `cargo` y `texto_vacante` requieren texto no vacío. Un fragmento profesional aprobado es suficiente para completar el campo correspondiente.
+
+El [plan original](referencias/Plan_desarrollo_CVertex.docx), sección 4, pide una fuente verificable para las ofertas reales y define `fecha_consulta` como fecha de consulta. Hay dos vías documentales. La fuente del anuncio puede confirmarse y consultarse directamente. El equipo también puede aceptar la revisión archivada como fuente verificable de la copia histórica, con URL fija, clave de fila y fecha de una consulta efectivamente registrada. El cotejo actual respalda la copia archivada. Esa segunda vía requiere aclarar su uso con Manuel y documentar que la consulta es al archivo histórico, con vigencia del anuncio todavía desconocida. Los JSON candidatos siguen con los campos pendientes.
+
+## Bloqueos A–D
+
+| Clase | Efecto | Qué permite avanzar |
+| --- | --- | --- |
+| **A · Contrato** | Los 50 borradores fallan `1.0.0`. Los perfiles necesitan clasificación, documento resoluble y texto profesional. Las vacantes necesitan clasificación, fecha y texto, además de una fuente verificable si son reales. | Aportar evidencia para los campos obligatorios y materializar únicamente datos sustentados. Conservar las listas y nulos admitidos. Si una fila sigue sin evidencia obligatoria, queda fuera. |
+| **B · Calidad** | La experiencia estimada, la posible mezcla de requisitos, las habilidades extraídas y el estado histórico limitan la interpretación del ranking. | Tras resolver A y C, permiten un piloto exploratorio con advertencias explícitas cuando se conserva la incertidumbre. La experiencia puede seguir en `null`. |
+| **C · Procedencia, permisos y privacidad** | La correspondencia con el archivo público está verificada. La autorización de uso de terceros, la clasificación y la revisión de datos personales siguen pendientes. | Confirmar qué material puede usarse y compartirse, depurar los textos y limitar el paquete a la evidencia autorizada. El permiso y la aprobación quedan documentados por separado. |
+| **D · Evaluación independiente** | Las asociaciones históricas y cualquier solapamiento con datos de desarrollo pueden sesgar la conclusión. Una selección equilibrada de una fuente tampoco representa por sí sola el mercado laboral. | Confirmar separación respecto a datos usados para desarrollo o ajuste. Congelar la muestra y configuración, obtener juicios ciegos independientes y consenso completo, y acotar las conclusiones a la muestra. |
+
+## Rutas comparadas
+
+| Ruta | Registros aprovechables | Evidencia y trabajo | Alcance defendible |
+| --- | --- | --- | --- |
+| Normalizar los 50 históricos | 0 inmediatos. Techo condicionado de 10 perfiles y 40 vacantes. | Aclarar permiso, clasificación, fuentes y fechas. Cerrar 50 fichas. Construir tres archivos de entrada mediante los validadores existentes. Una exportación desde las fichas revisadas sería opcional para ahorrar transcripción. | Piloto exploratorio tras resolver A y C. Evaluación independiente solo si se resuelve D. |
+| Usar un subconjunto histórico | 0 inmediatos. Primer objetivo de 3 perfiles y 20 vacantes, sujeto a la evidencia de esas filas. | Resolver primero los permisos y la referencia archivada a nivel de lote. Revisar solo las filas preseleccionadas con respaldo verificable y conservar diversidad. Se reutilizan los mismos validadores y el piloto actual. | Piloto de menor costo. La evaluación independiente conserva los requisitos de D y el alcance reducido. |
+| Diseñar un conjunto ficticio nuevo | 0 registros históricos requeridos. Propuesta de 3 perfiles y 20 vacantes nuevos. | Autoría original sin textos privados ni copias de este conjunto. Registrar el origen y fecha efectivos de las consultas del catálogo ficticio. Preparar casos y requisitos explícitos desde su diseño. Se reutilizan el contrato, validadores, flujo piloto y etiquetado existentes. | Puede sostener una evaluación independiente dentro del dominio **ficticio** si se congela antes de ajustar, se etiqueta a ciegas y se completa la cobertura. Su alcance se limita a los escenarios diseñados. |
+
+Las tres rutas caben en `1.0.0`. El menor esfuerzo consiste en resolver primero la procedencia y el alcance de uso del lote histórico, con una decisión expresa sobre si el archivo público versionado sirve como fuente. Si se confirma, revisar un subconjunto de **3 perfiles y 20 vacantes** antes de invertir en las 50 fichas. Si faltan permisos o evidencia obligatoria, el mismo tamaño con material ficticio nuevo permite avanzar en una evaluación acotada con **60 pares**, **120 juicios** y **60 consensos**.
+
+## Entregables y alcance de publicación
+
+En `.cache/piloto_08/externo_candidato/`, `fichas_revision_humana.md` contiene las 50 fichas con los resultados automáticos separados de las celdas de decisión. `cotejo_fuente_revision.json` conserva la verificación privada por registro. Cada ficha deja pendientes la atribución, el texto, la experiencia, los requisitos aplicables, la privacidad, la procedencia y la clasificación. La firma humana es independiente del diagnóstico.
+
+Se puede cerrar la infraestructura de preselección, sus pruebas sintéticas y la documentación metodológica agregada. Los manifiestos, fichas privadas, currículo, fuentes y registros seleccionados quedan fuera de publicación. El piloto histórico y sus resultados siguen pendientes de la evidencia y la revisión de la muestra.

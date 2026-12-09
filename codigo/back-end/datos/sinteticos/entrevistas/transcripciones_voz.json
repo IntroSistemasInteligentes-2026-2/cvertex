@@ -1,0 +1,29 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "transcripcion_id": "transcripcion_sint_entrevista_python_001",
+      "audio_ref": "sintetico://entrevista_python",
+      "texto_transcrito": "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas. Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué valores faltantes. Verifiqué el resultado comparando el número de filas antes y después porque necesitaba detectar pérdidas inesperadas; documenté los cambios en un reporte.",
+      "texto_final": null,
+      "idioma": "es",
+      "origen_idioma": "configurado",
+      "modelo": "motor_simulado",
+      "dispositivo": "cpu",
+      "tipo_computo": "int8",
+      "estado_procesamiento": "generada",
+      "estado_confirmacion": "pendiente",
+      "segmentos": [
+        {
+          "inicio": 0.0,
+          "fin": 8.0,
+          "texto": "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas. Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué valores faltantes. Verifiqué el resultado comparando el número de filas antes y después porque necesitaba detectar pérdidas inesperadas; documenté los cambios en un reporte."
+        }
+      ],
+      "duracion_audio_segundos": 8.0,
+      "tiempo_transcripcion_segundos": null,
+      "advertencias": ["Dato sintético para integración; no procede de inferencia Whisper ni de un candidato."],
+      "error": null
+    }
+  ]
+}

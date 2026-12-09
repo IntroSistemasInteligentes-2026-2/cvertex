@@ -1,0 +1,7 @@
+-r requirements.txt
+httpx>=0.28,<1
+
+pytest>=8,<10
+ipython>=8,<10
+ipykernel==7.4.0
+matplotlib==3.11.2

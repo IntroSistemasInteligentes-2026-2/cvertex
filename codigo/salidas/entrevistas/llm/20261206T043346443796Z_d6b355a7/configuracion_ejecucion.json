@@ -1,0 +1,60 @@
+{
+  "motor": "llm",
+  "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+  "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "version_prompt_preguntas": "entrevista_preguntas_v2",
+  "version_prompt_evaluacion": "entrevista_evaluacion_v8",
+  "parametros_generacion": {
+    "temperatura": 0,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "perfil_id": "perfil_sint_001",
+  "version_perfil": 1,
+  "vacante_id": "vacante_sint_001",
+  "version_vacante": 1,
+  "errores": [],
+  "limitaciones": [
+    "Las evaluaciones requieren revisión humana; no son decisiones de contratación."
+  ],
+  "tiempo_preguntas_segundos": 64.46,
+  "caso_validacion": "Respuestas sintéticas controladas según requisito; no se modificaron las entradas originales.",
+  "tiempo_evaluacion_segundos": 80.15,
+  "preguntas_pendientes": [],
+  "evidencias_puntajes": [
+    {
+      "respuesta_id": "respuesta_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "citas_por_criterio": {
+        "pertinencia": "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas.",
+        "cobertura": "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas.",
+        "razonamiento": "Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes.",
+        "claridad": "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas."
+      },
+      "omisiones": []
+    },
+    {
+      "respuesta_id": "respuesta_sint_002",
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "citas_por_criterio": {
+        "pertinencia": "En una práctica usé SQL para un reporte de ventas.",
+        "cobertura": "Seleccioné fecha y producto con SELECT, filtré registros anulados con WHERE y agrupé por mes con GROUP BY.",
+        "razonamiento": "Seleccioné fecha y producto con SELECT, filtré registros anulados con WHERE y agrupé por mes con GROUP BY.",
+        "claridad": "Seleccioné fecha y producto con SELECT, filtré registros anulados con WHERE y agrupé por mes con GROUP BY."
+      },
+      "omisiones": []
+    },
+    {
+      "respuesta_id": "respuesta_sint_003",
+      "pregunta_id": "entrevista_sint_001_pregunta_03",
+      "citas_por_criterio": {
+        "pertinencia": "Durante ese período limpié tablas con Python y preparé reportes con SQL.",
+        "cobertura": "Durante ese período limpié tablas con Python y preparé reportes con SQL.",
+        "razonamiento": "Durante ese período limpié tablas con Python y preparé reportes con SQL.",
+        "claridad": "Tuve seis meses de experiencia en análisis de datos."
+      },
+      "omisiones": []
+    }
+  ],
+  "fallos_inferencia": []
+}

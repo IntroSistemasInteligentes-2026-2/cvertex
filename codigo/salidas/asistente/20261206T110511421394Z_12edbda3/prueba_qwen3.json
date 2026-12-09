@@ -1,0 +1,21 @@
+{
+  "version_esquema": "1.0.0",
+  "casos": [
+    {
+      "caso": "evidence",
+      "pregunta": "Por que recomiendas esta vacante? Explica las habilidades y la experiencia.",
+      "error": {
+        "tipo": "InferenciaAsistenteInvalida",
+        "detalle": "Los IDs de evidencia deben figurar solo en evidencia_ids, no en el texto."
+      }
+    },
+    {
+      "caso": "missing",
+      "pregunta": "Que experiencia de mi perfil respalda esta recomendacion?",
+      "error": {
+        "tipo": "InferenciaAsistenteInvalida",
+        "detalle": "Qwen3 atribuyó un área de experiencia no documentada."
+      }
+    }
+  ]
+}

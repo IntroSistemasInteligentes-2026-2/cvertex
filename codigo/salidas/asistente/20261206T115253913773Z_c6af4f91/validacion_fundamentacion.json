@@ -1,0 +1,167 @@
+{
+  "version_esquema": "1.0.0",
+  "casos": [
+    {
+      "caso": "suficiente",
+      "perfil": {
+        "perfil_id": "validacion_06_suficiente",
+        "habilidades": [
+          "Python",
+          "SQL"
+        ],
+        "educacion_texto": null,
+        "experiencia_texto": "Durante seis meses analice datos de ventas con Python y SQL.",
+        "experiencia_meses": 6,
+        "cargo_objetivo": "Analista de datos junior",
+        "categoria_perfil": null,
+        "ubicaciones_preferidas": [],
+        "modalidades_preferidas": [],
+        "tipo_dato": null,
+        "fuente_dataset": null,
+        "fila_origen": null
+      },
+      "vacante_id": "vacante_sint_001",
+      "pregunta": "Que habilidades y experiencia cumplen los requisitos de esta vacante?",
+      "resultado": {
+        "version_esquema": "1.0.0",
+        "estado": "respondida",
+        "respuesta": "El perfil cumple los requisitos de habilidades y experiencia de la vacante. En cuanto a habilidades, el perfil indica conocimientos en 'Python' y 'SQL', lo cual coincide con las habilidades requeridas por la vacante ('python' y 'sql') según las comprobaciones del ranking. Respecto a la experiencia, el perfil tiene 6 meses de experiencia, lo que cumple con la experiencia mínima requerida de 6 meses establecida en la vacante. Esta coincidencia se basa en la comprobación de experiencia mínima meses (valor perfil: 6, valor requerido: 6) y en el texto de experiencia que menciona 'Durante seis meses analice datos de ventas con Python y SQL', que acredita el uso práctico de estas habilidades en un contexto de análisis de datos. El cargo objetivo del perfil ('Analista de datos junior') también coincide con el cargo requerido por la vacante ('Analista de datos junior').",
+        "evidencias": [
+          {
+            "evidencia_id": "evidencia_92ed4932a0c0d6742c2b",
+            "origen": "perfil",
+            "campo": "habilidades[0]",
+            "entidad_id": "validacion_06_suficiente",
+            "version": 1,
+            "valor": "Python"
+          },
+          {
+            "evidencia_id": "evidencia_b108747282ff0cd4b8a3",
+            "origen": "perfil",
+            "campo": "habilidades[1]",
+            "entidad_id": "validacion_06_suficiente",
+            "version": 1,
+            "valor": "SQL"
+          },
+          {
+            "evidencia_id": "evidencia_8a17b690a5254beb048b",
+            "origen": "perfil",
+            "campo": "experiencia_meses",
+            "entidad_id": "validacion_06_suficiente",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_897902a9b34326e787da",
+            "origen": "perfil",
+            "campo": "experiencia_texto",
+            "entidad_id": "validacion_06_suficiente",
+            "version": 1,
+            "valor": "Durante seis meses analice datos de ventas con Python y SQL."
+          },
+          {
+            "evidencia_id": "evidencia_03a9198a53e14e744e1b",
+            "origen": "vacante",
+            "campo": "cargo",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "Analista de datos junior"
+          },
+          {
+            "evidencia_id": "evidencia_bb11d035f3c89e6e861d",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[0]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "python"
+          },
+          {
+            "evidencia_id": "evidencia_ecc52e4125f4e121a321",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[1]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "sql"
+          },
+          {
+            "evidencia_id": "evidencia_534f3da18abe27335e61",
+            "origen": "vacante",
+            "campo": "experiencia_minima_meses",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_11c2256bcfb5c1c9d0c4",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[0]",
+            "entidad_id": "ejecucion_5ff696dd884846dd849299739da59cfe",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"python\",\"valor_requerido\":\"python\"}"
+          },
+          {
+            "evidencia_id": "evidencia_16864f795c18e3d61060",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[1]",
+            "entidad_id": "ejecucion_5ff696dd884846dd849299739da59cfe",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"sql\",\"valor_requerido\":\"sql\"}"
+          },
+          {
+            "evidencia_id": "evidencia_2726d8df1df50169defb",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[2]",
+            "entidad_id": "ejecucion_5ff696dd884846dd849299739da59cfe",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"experiencia_minima_meses\",\"estado\":\"cumple\",\"valor_perfil\":6,\"valor_requerido\":6}"
+          }
+        ],
+        "advertencias": [],
+        "perfil_id": "validacion_06_suficiente",
+        "version_perfil": 1,
+        "vacante_id": "vacante_sint_001",
+        "version_vacante": 1,
+        "ejecucion_id": "ejecucion_5ff696dd884846dd849299739da59cfe",
+        "metodo_recomendacion": "tfidf",
+        "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+        "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "version_prompt": "asistente_vacantes_v7",
+        "intentos_inferencia": 1,
+        "tiempo_inferencia_segundos": 50.298767700005556
+      },
+      "salidas_brutas": [
+        "{\n  \"advertencias\": [],\n  \"estado\": \"respondida\",\n  \"evidencia_ids\": [\n    \"evidencia_92ed4932a0c0d6742c2b\",\n    \"evidencia_b108747282ff0cd4b8a3\",\n    \"evidencia_8a17b690a5254beb048b\",\n    \"evidencia_897902a9b34326e787da\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_bb11d035f3c89e6e861d\",\n    \"evidencia_ecc52e4125f4e121a321\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_11c2256bcfb5c1c9d0c4\",\n    \"evidencia_16864f795c18e3d61060\",\n    \"evidencia_2726d8df1df50169defb\"\n  ],\n  \"respuesta\": \"El perfil cumple los requisitos de habilidades y experiencia de la vacante. En cuanto a habilidades, el perfil indica conocimientos en 'Python' y 'SQL', lo cual coincide con las habilidades requeridas por la vacante ('python' y 'sql') según las comprobaciones del ranking. Respecto a la experiencia, el perfil tiene 6 meses de experiencia, lo que cumple con la experiencia mínima requerida de 6 meses establecida en la vacante. Esta coincidencia se basa en la comprobación de experiencia mínima meses (valor perfil: 6, valor requerido: 6) y en el texto de experiencia que menciona 'Durante seis meses analice datos de ventas con Python y SQL', que acredita el uso práctico de estas habilidades en un contexto de análisis de datos. El cargo objetivo del perfil ('Analista de datos junior') también coincide con el cargo requerido por la vacante ('Analista de datos junior').\"\n}"
+      ]
+    },
+    {
+      "caso": "insuficiente",
+      "perfil": {
+        "perfil_id": "validacion_06_insuficiente",
+        "habilidades": [
+          "Python",
+          "SQL"
+        ],
+        "educacion_texto": null,
+        "experiencia_texto": null,
+        "experiencia_meses": null,
+        "cargo_objetivo": "Analista de datos junior",
+        "categoria_perfil": null,
+        "ubicaciones_preferidas": [],
+        "modalidades_preferidas": [],
+        "tipo_dato": null,
+        "fuente_dataset": null,
+        "fila_origen": null
+      },
+      "vacante_id": "vacante_sint_001",
+      "pregunta": "Que experiencia demuestra mi perfil para esta vacante?",
+      "error": {
+        "tipo": "InferenciaAsistenteInvalida",
+        "detalle": "Qwen3 atribuyó un área de experiencia no documentada."
+      },
+      "salidas_brutas": [
+        "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia. No se puede verificar la duración específica de experiencia en áreas, tecnologías o tareas concretas.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_a47202689fc27a56ea18\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_eee627eac855615452f0\"\n  ],\n  \"respuesta\": \"El perfil no documenta experiencia ni meses de experiencia, por lo que no se puede verificar la duración específica de experiencia en áreas, tecnologías o tareas concretas. El requisito de al menos 6 meses de experiencia no se cumple porque el perfil no proporciona información sobre experiencia en meses. Esta falta de información se confirma en la comprobación de requisitos del ranking, que indica 'sin_evidencia' para el requisito de experiencia mínima de meses.\"\n}",
+        "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia. No se puede atribuir experiencia a áreas, tecnologías o tareas concretas debido a la falta de información.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_a47202689fc27a56ea18\",\n    \"evidencia_03a9198a53e14e744e1b\",\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_eee627eac855615452f0\"\n  ],\n  \"respuesta\": \"El perfil no documenta experiencia ni meses de experiencia, por lo que no se puede verificar ni atribuir experiencia a áreas, tecnologías o tareas concretas. El requisito de al menos 6 meses de experiencia no se puede comprobar debido a la ausencia de información sobre duración de experiencia en el perfil. Esta situación se confirma en la comprobación de requisitos del ranking, que indica 'sin_evidencia' para el requisito de experiencia mínima de meses.\"\n}"
+      ]
+    }
+  ]
+}

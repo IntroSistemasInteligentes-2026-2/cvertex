@@ -1,0 +1,52 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "vacante_id": "vacante_sint_001",
+      "version_vacante": 1,
+      "estado": "finalizada",
+      "version_rubrica": "rubrica_v1",
+      "preguntas": [
+        {
+          "orden": 1,
+          "pregunta_id": "entrevista_sint_001_pregunta_01",
+          "requisito_evaluado": "python",
+          "rubrica": {
+            "claridad": "La pregunta debe estar clara y directa, sin ambigüedades, y debe exigir que el candidato explique su experiencia con Python en el contexto de limpieza de datos o preparación de reportes.",
+            "cobertura": "Se debe evaluar si el candidato menciona específicamente cómo ha usado Python para limpiar datos o automatizar tareas relacionadas con reportes.",
+            "pertinencia": "La respuesta debe estar directamente relacionada con el uso de Python en el análisis de datos, no con otras herramientas o tareas fuera del perfil.",
+            "razonamiento": "El uso de Python como herramienta para limpieza de datos es un requisito explícito del perfil y la vacante, por lo que se debe verificar que el candidato pueda describir una situación real en la que aplicó Python en este contexto."
+          },
+          "texto_pregunta": "¿Puedes explicar un ejemplo específico en el que usaste Python para limpiar datos o preparar un reporte de seguimiento?"
+        },
+        {
+          "orden": 2,
+          "pregunta_id": "entrevista_sint_001_pregunta_02",
+          "requisito_evaluado": "sql",
+          "rubrica": {
+            "claridad": "La pregunta debe ser directa y enfocada en el uso de SQL para manipular datos, sin introducir herramientas o tareas adicionales.",
+            "cobertura": "Se debe evaluar si el candidato describe cómo utilizó SQL para extraer, filtrar o estructurar datos en un proceso de análisis.",
+            "pertinencia": "La respuesta debe estar centrada en el uso de SQL en el contexto de limpieza de datos o generación de reportes, como se especifica en el perfil.",
+            "razonamiento": "Dado que SQL es una habilidad clave para el análisis de datos y se menciona explícitamente en el perfil y la vacante, se debe verificar que el candidato pueda dar un ejemplo concreto de su uso en un entorno de trabajo real."
+          },
+          "texto_pregunta": "¿Puedes dar un ejemplo en el que usaste SQL para extraer o estructurar datos que luego usaste en un reporte de seguimiento?"
+        },
+        {
+          "orden": 3,
+          "pregunta_id": "entrevista_sint_001_pregunta_03",
+          "requisito_evaluado": "experiencia_minima_meses",
+          "rubrica": {
+            "claridad": "La pregunta debe exigir que el candidato muestre claramente cuántos meses de experiencia tiene en análisis de datos, y debe estar alineada con el requisito de seis meses.",
+            "cobertura": "Se debe verificar que el candidato indique explícitamente que tiene al menos seis meses de experiencia en análisis de datos, y que esta experiencia esté relacionada con el uso de Python o SQL.",
+            "pertinencia": "La experiencia debe estar directamente vinculada al análisis de datos, no a tareas generales o no relacionadas con el rol.",
+            "razonamiento": "El requisito de al menos seis meses de experiencia en análisis de datos es explícito en la vacante y el perfil, por lo que se debe evaluar que el candidato pueda confirmar esta experiencia y relacionarla con las habilidades técnicas mencionadas."
+          },
+          "texto_pregunta": "¿Cuántos meses de experiencia tienes en análisis de datos, y puedes describir una tarea específica en la que aplicaste Python o SQL durante ese tiempo?"
+        }
+      ]
+    }
+  ]
+}

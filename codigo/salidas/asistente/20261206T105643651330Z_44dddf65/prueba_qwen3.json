@@ -1,0 +1,231 @@
+{
+  "version_esquema": "1.0.0",
+  "casos": [
+    {
+      "caso": "evidence",
+      "pregunta": "Por que recomiendas esta vacante? Explica las habilidades y la experiencia.",
+      "resultado": {
+        "version_esquema": "1.0.0",
+        "estado": "respondida",
+        "respuesta": "Se recomienda esta vacante porque el perfil del candidato cumple con los requisitos clave establecidos en la vacante. El perfil posee las habilidades requeridas: Python y SQL, como se evidencia en la evidencia_d060e10e6a8f0f901fd2 y evidencia_72ec8d93a682b596b060, respectivamente. Además, el perfil tiene seis meses de experiencia en análisis de datos, lo cual cumple con la experiencia mínima requerida de seis meses, según la evidencia_0705f665c5abfdf9f6f2. Estos requisitos se alinean directamente con las especificaciones de la vacante, que requiere Python, SQL y al menos seis meses de experiencia en análisis de datos, como se indica en la evidencia_bb11d035f3c89e6e861d, evidencia_ecc52e4125f4e121a321 y evidencia_534f3da18abe27335e61. La similitud textual del perfil con la vacante es de 0.66488, posicionándolo en el primer lugar según el método TF-IDF, lo que refuerza la coherencia entre el perfil y la oferta.",
+        "evidencias": [
+          {
+            "evidencia_id": "evidencia_d060e10e6a8f0f901fd2",
+            "origen": "perfil",
+            "campo": "habilidades[0]",
+            "entidad_id": "perfil_asistente_real_evidence",
+            "version": 1,
+            "valor": "Python"
+          },
+          {
+            "evidencia_id": "evidencia_72ec8d93a682b596b060",
+            "origen": "perfil",
+            "campo": "habilidades[1]",
+            "entidad_id": "perfil_asistente_real_evidence",
+            "version": 1,
+            "valor": "SQL"
+          },
+          {
+            "evidencia_id": "evidencia_0705f665c5abfdf9f6f2",
+            "origen": "perfil",
+            "campo": "experiencia_meses",
+            "entidad_id": "perfil_asistente_real_evidence",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_bb11d035f3c89e6e861d",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[0]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "python"
+          },
+          {
+            "evidencia_id": "evidencia_ecc52e4125f4e121a321",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[1]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "sql"
+          },
+          {
+            "evidencia_id": "evidencia_534f3da18abe27335e61",
+            "origen": "vacante",
+            "campo": "experiencia_minima_meses",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_0d5852d8fee1b4dcd040",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[0]",
+            "entidad_id": "ejecucion_092bc03a2c514929b4e630939a3620d9",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"python\",\"valor_requerido\":\"python\"}"
+          },
+          {
+            "evidencia_id": "evidencia_b6639ae39d035cd4f0f7",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[1]",
+            "entidad_id": "ejecucion_092bc03a2c514929b4e630939a3620d9",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"sql\",\"valor_requerido\":\"sql\"}"
+          },
+          {
+            "evidencia_id": "evidencia_bc53bbfaa54719351952",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[2]",
+            "entidad_id": "ejecucion_092bc03a2c514929b4e630939a3620d9",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"experiencia_minima_meses\",\"estado\":\"cumple\",\"valor_perfil\":6,\"valor_requerido\":6}"
+          }
+        ],
+        "advertencias": [
+          "Se rechazó una primera salida inválida del modelo y se corrigió en un único reintento."
+        ],
+        "perfil_id": "perfil_asistente_real_evidence",
+        "version_perfil": 1,
+        "vacante_id": "vacante_sint_001",
+        "version_vacante": 1,
+        "ejecucion_id": "ejecucion_092bc03a2c514929b4e630939a3620d9",
+        "metodo_recomendacion": "tfidf",
+        "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+        "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "version_prompt": "asistente_vacantes_v2",
+        "intentos_inferencia": 2,
+        "tiempo_inferencia_segundos": 120.916092200001
+      }
+    },
+    {
+      "caso": "missing",
+      "pregunta": "Que experiencia de mi perfil respalda esta recomendacion?",
+      "resultado": {
+        "version_esquema": "1.0.0",
+        "estado": "informacion_insuficiente",
+        "respuesta": "El perfil no documenta experiencia ni meses de experiencia, por lo que no hay evidencia de que el candidato cumpla con la experiencia mínima requerida de seis meses. Aunque el perfil menciona habilidades como Python y SQL, que coinciden con las requeridas en la vacante, la experiencia en análisis de datos no está presente en el perfil. Por ello, no se puede respaldar la recomendación con base en experiencia del perfil.",
+        "evidencias": [
+          {
+            "evidencia_id": "evidencia_d6a695f7e903e17ec5ec",
+            "origen": "perfil",
+            "campo": "habilidades[0]",
+            "entidad_id": "perfil_asistente_real_missing",
+            "version": 1,
+            "valor": "Python"
+          },
+          {
+            "evidencia_id": "evidencia_3ebe314d560bd39ec0ef",
+            "origen": "perfil",
+            "campo": "habilidades[1]",
+            "entidad_id": "perfil_asistente_real_missing",
+            "version": 1,
+            "valor": "SQL"
+          },
+          {
+            "evidencia_id": "evidencia_5ee6f9ca359726ff770f",
+            "origen": "perfil",
+            "campo": "cargo_objetivo",
+            "entidad_id": "perfil_asistente_real_missing",
+            "version": 1,
+            "valor": "Analista de datos junior"
+          },
+          {
+            "evidencia_id": "evidencia_03a9198a53e14e744e1b",
+            "origen": "vacante",
+            "campo": "cargo",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "Analista de datos junior"
+          },
+          {
+            "evidencia_id": "evidencia_6adb4f37da45a60d558b",
+            "origen": "vacante",
+            "campo": "texto_vacante",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "Se requieren Python, SQL y por lo menos seis meses de experiencia en análisis de datos. Trabajo remoto."
+          },
+          {
+            "evidencia_id": "evidencia_bb11d035f3c89e6e861d",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[0]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "python"
+          },
+          {
+            "evidencia_id": "evidencia_ecc52e4125f4e121a321",
+            "origen": "vacante",
+            "campo": "habilidades_requeridas[1]",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "sql"
+          },
+          {
+            "evidencia_id": "evidencia_534f3da18abe27335e61",
+            "origen": "vacante",
+            "campo": "experiencia_minima_meses",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "6"
+          },
+          {
+            "evidencia_id": "evidencia_39274fc82ff24e5fba3f",
+            "origen": "recomendacion",
+            "campo": "puntaje_similitud",
+            "entidad_id": "ejecucion_d3ad6afe8c53476a84c20612634ec83a",
+            "version": "tfidf_v1",
+            "valor": "0.6648828147949555"
+          },
+          {
+            "evidencia_id": "evidencia_786aed96254705836877",
+            "origen": "recomendacion",
+            "campo": "posicion",
+            "entidad_id": "ejecucion_d3ad6afe8c53476a84c20612634ec83a",
+            "version": "tfidf_v1",
+            "valor": "1"
+          },
+          {
+            "evidencia_id": "evidencia_5e5cdad4cfecfc9498f3",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[0]",
+            "entidad_id": "ejecucion_d3ad6afe8c53476a84c20612634ec83a",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"python\",\"valor_requerido\":\"python\"}"
+          },
+          {
+            "evidencia_id": "evidencia_60bb409e341396c9d0a9",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[1]",
+            "entidad_id": "ejecucion_d3ad6afe8c53476a84c20612634ec83a",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"habilidad\",\"estado\":\"cumple\",\"valor_perfil\":\"sql\",\"valor_requerido\":\"sql\"}"
+          },
+          {
+            "evidencia_id": "evidencia_32d04b2126eea2f11e36",
+            "origen": "recomendacion",
+            "campo": "comprobaciones_requisitos[2]",
+            "entidad_id": "ejecucion_d3ad6afe8c53476a84c20612634ec83a",
+            "version": "requisitos_v1",
+            "valor": "{\"requisito\":\"experiencia_minima_meses\",\"estado\":\"sin_evidencia\",\"valor_perfil\":null,\"valor_requerido\":6}"
+          }
+        ],
+        "advertencias": [
+          "El perfil no documenta experiencia ni meses de experiencia."
+        ],
+        "perfil_id": "perfil_asistente_real_missing",
+        "version_perfil": 1,
+        "vacante_id": "vacante_sint_001",
+        "version_vacante": 1,
+        "ejecucion_id": "ejecucion_d3ad6afe8c53476a84c20612634ec83a",
+        "metodo_recomendacion": "tfidf",
+        "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+        "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "version_prompt": "asistente_vacantes_v2",
+        "intentos_inferencia": 1,
+        "tiempo_inferencia_segundos": 59.05801659999997
+      }
+    }
+  ]
+}

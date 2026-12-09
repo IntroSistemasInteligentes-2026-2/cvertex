@@ -1,0 +1,29 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "transcripcion_id": "transcripcion_e16f532083124c4c9c17c1a86aa89721",
+      "audio_ref": "C:\\Dev\\CVertex\\cvertex\\datos\\audio\\prueba_es.wav",
+      "texto_transcrito": "probando, probando audio, probando, probando, probando audio, texto, texto, texto claro, captura sonida, texto, texto",
+      "texto_final": null,
+      "idioma": "es",
+      "origen_idioma": "configurado",
+      "modelo": "base",
+      "dispositivo": "cpu",
+      "tipo_computo": "int8",
+      "estado_procesamiento": "generada",
+      "estado_confirmacion": "pendiente",
+      "segmentos": [
+        {
+          "inicio": 0.0,
+          "fin": 16.0,
+          "texto": "probando, probando audio, probando, probando, probando audio, texto, texto, texto claro, captura sonida, texto, texto"
+        }
+      ],
+      "duracion_audio_segundos": 16.21,
+      "tiempo_transcripcion_segundos": 22.242,
+      "advertencias": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "respuestas_evaluadas": 1,
+      "promedio_por_criterio": {
+        "pertinencia": 2,
+        "cobertura": 2,
+        "razonamiento": 2,
+        "claridad": 2
+      },
+      "fortalezas": [
+        "Usé Python con pandas para limpiar una tabla de ventas. (respuesta: «En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas.»)",
+        "Verifiqué el resultado comparando el número de filas antes y después porque necesitaba detectar pérdidas inesperadas; (respuesta: «Verifiqué el resultado comparando el número de filas antes y después porque necesitaba detectar pérdidas inesperadas;»)"
+      ],
+      "acciones_mejora": [
+        "Podrías precisar cómo el uso de Python se relaciona directamente con la verificación del resultado, por ejemplo, mediante una función o validación automática en código. (respuesta: «documenté los cambios en un reporte.»)",
+        "Revisión pendiente de: entrevista_sint_001_pregunta_02, entrevista_sint_001_pregunta_03."
+      ]
+    }
+  ]
+}

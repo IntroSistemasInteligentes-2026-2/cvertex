@@ -1,0 +1,29 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "respuesta_id": "respuesta_sint_001",
+      "entrevista_id": "entrevista_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "texto_respuesta": "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas. Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes. Comparé el conteo de filas antes y después y documenté los cambios en un reporte.",
+      "origen_respuesta": "texto",
+      "transcripcion_id": null
+    },
+    {
+      "respuesta_id": "respuesta_sint_002",
+      "entrevista_id": "entrevista_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "texto_respuesta": "En una práctica usé SQL para consultar fecha y producto de una tabla de ventas con SELECT. Revisé diez filas de muestra y exporté la consulta. Esa fue la parte que realicé.",
+      "origen_respuesta": "texto",
+      "transcripcion_id": null
+    },
+    {
+      "respuesta_id": "respuesta_sint_003",
+      "entrevista_id": "entrevista_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_03",
+      "texto_respuesta": "Tuve seis meses de experiencia en análisis de datos. Durante ese período limpié tablas con Python y preparé reportes con SQL. Revisé duplicados, agrupé resultados por mes y comparé totales con la fuente antes de entregar el reporte.",
+      "origen_respuesta": "texto",
+      "transcripcion_id": null
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "vacante_id": "vacante_sint_001",
+      "version_vacante": 1,
+      "cargo": "Analista de datos junior",
+      "texto_vacante": "Se requieren Python, SQL y por lo menos seis meses de experiencia en análisis de datos. Trabajo remoto.",
+      "habilidades_requeridas": [
+        "python",
+        "sql"
+      ],
+      "experiencia_minima_meses": 6,
+      "ubicacion": "bogota",
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_002",
+      "version_vacante": 1,
+      "cargo": "Auxiliar de inteligencia de negocio",
+      "texto_vacante": "Consolida registros de varias áreas, depura las tablas de origen y automatiza informes para el cierre mensual. Se requieren Python, SQL y tres meses de experiencia. Asistencia parcial a la oficina de Bogotá.",
+      "habilidades_requeridas": [
+        "python",
+        "sql"
+      ],
+      "experiencia_minima_meses": 3,
+      "ubicacion": "bogota",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_003",
+      "version_vacante": 1,
+      "cargo": "Analista de datos sénior",
+      "texto_vacante": "Lidera la limpieza de tablas y la preparación de reportes de seguimiento. Se requieren Python, SQL y cuatro años de experiencia en análisis de datos. El trabajo alterna oficina y casa en Bogotá.",
+      "habilidades_requeridas": [
+        "python",
+        "sql"
+      ],
+      "experiencia_minima_meses": 48,
+      "ubicacion": "bogota",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_004",
+      "version_vacante": 1,
+      "cargo": "Auxiliar de calidad de datos",
+      "texto_vacante": "Revisa duplicados con SQL. Se requiere SQL y no se exige experiencia previa. Presencial en Cali.",
+      "habilidades_requeridas": [
+        "sql"
+      ],
+      "experiencia_minima_meses": 0,
+      "ubicacion": "cali",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_005",
+      "version_vacante": 1,
+      "cargo": "Analista de tableros",
+      "texto_vacante": "Construye tableros de indicadores. Se requieren Power BI, DAX y un año de experiencia. Híbrido en Medellín.",
+      "habilidades_requeridas": [
+        "power_bi",
+        "dax"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": "medellin",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_006",
+      "version_vacante": 1,
+      "cargo": "Ingeniero de canalizaciones de datos",
+      "texto_vacante": "Mantiene flujos de procesamiento por lotes, revisa alertas y recupera cargas fallidas. Se requieren Airflow y Spark. El puesto es remoto.",
+      "habilidades_requeridas": [
+        "airflow",
+        "spark"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": null,
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_007",
+      "version_vacante": 1,
+      "cargo": "Desarrollador Java",
+      "texto_vacante": "Se requiere Java, Spring Boot y dos años de experiencia. Híbrido en Medellín.",
+      "habilidades_requeridas": [
+        "java",
+        "spring_boot"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "medellin",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_008",
+      "version_vacante": 1,
+      "cargo": "Ingeniero de servicios REST",
+      "texto_vacante": "Construye endpoints y migra consultas a PostgreSQL. Se requieren Java, PostgreSQL y tres años de experiencia. Presencial en Medellín.",
+      "habilidades_requeridas": [
+        "java",
+        "postgresql"
+      ],
+      "experiencia_minima_meses": 36,
+      "ubicacion": "medellin",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_009",
+      "version_vacante": 1,
+      "cargo": "Arquitecto de aplicaciones JVM",
+      "texto_vacante": "Define la arquitectura de servicios, revisa integraciones y acompaña a otros desarrolladores. Se requieren Java, Spring Boot y cinco años de experiencia. El puesto es remoto y se coordina desde Bogotá.",
+      "habilidades_requeridas": [
+        "java",
+        "spring_boot"
+      ],
+      "experiencia_minima_meses": 60,
+      "ubicacion": "bogota",
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_010",
+      "version_vacante": 1,
+      "cargo": "Desarrollador Node.js",
+      "texto_vacante": "Construye servicios HTTP con JavaScript y Node.js. Ambas tecnologías son obligatorias. Se requieren dos años de experiencia. Híbrido en Medellín.",
+      "habilidades_requeridas": [
+        "javascript",
+        "node_js"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "medellin",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_011",
+      "version_vacante": 1,
+      "cargo": "Desarrollador de mantenimiento de APIs",
+      "texto_vacante": "Corrige fallos de servicios y revisa cambios en el repositorio. Se requieren Java, Git y un año de experiencia. Trabajo remoto.",
+      "habilidades_requeridas": [
+        "java",
+        "git"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": null,
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_012",
+      "version_vacante": 1,
+      "cargo": "Integrador de servicios",
+      "texto_vacante": "Conecta aplicaciones internas con servicios HTTP. Se requieren C#, .NET y un año de experiencia. Presencial en Bogotá.",
+      "habilidades_requeridas": [
+        "csharp",
+        "dotnet"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": "bogota",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_013",
+      "version_vacante": 1,
+      "cargo": "Desarrollador frontend",
+      "texto_vacante": "Implementa componentes web. Se requieren JavaScript, React y dieciocho meses de experiencia. Trabajo remoto con equipo en Cali.",
+      "habilidades_requeridas": [
+        "javascript",
+        "react"
+      ],
+      "experiencia_minima_meses": 18,
+      "ubicacion": "cali",
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_014",
+      "version_vacante": 1,
+      "cargo": "Desarrollador de interfaces de usuario",
+      "texto_vacante": "Convierte flujos de pantalla en componentes reutilizables y añade estados de interacción. Se requieren TypeScript, React y un año de experiencia. Trabajo remoto.",
+      "habilidades_requeridas": [
+        "typescript",
+        "react"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": null,
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_015",
+      "version_vacante": 1,
+      "cargo": "Líder frontend",
+      "texto_vacante": "Coordina la evolución de una aplicación web y guía revisiones de código. Se requieren React, TypeScript y cuatro años de experiencia. Híbrido en Bogotá.",
+      "habilidades_requeridas": [
+        "react",
+        "typescript"
+      ],
+      "experiencia_minima_meses": 48,
+      "ubicacion": "bogota",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_016",
+      "version_vacante": 1,
+      "cargo": "Maquetador web",
+      "texto_vacante": "Se requiere HTML y CSS. No se exige experiencia previa. Presencial en Cali.",
+      "habilidades_requeridas": [
+        "html",
+        "css"
+      ],
+      "experiencia_minima_meses": 0,
+      "ubicacion": "cali",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_017",
+      "version_vacante": 1,
+      "cargo": "Desarrollador Vue",
+      "texto_vacante": "Agrega pantallas a una aplicación existente. Se requieren JavaScript, Vue y un año de experiencia. Trabajo remoto con equipo en Cali.",
+      "habilidades_requeridas": [
+        "javascript",
+        "vue"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": "cali",
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_018",
+      "version_vacante": 1,
+      "cargo": "Diseñador y desarrollador web",
+      "texto_vacante": "Mantiene prototipos de navegación e implementa sus componentes. Se requiere React y Figma. Trabajo remoto con equipo en Cali.",
+      "habilidades_requeridas": [
+        "react",
+        "figma"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": "cali",
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_019",
+      "version_vacante": 1,
+      "cargo": "Analista de inventarios",
+      "texto_vacante": "Se requieren Excel, gestión de inventarios y dos años de experiencia. Presencial en Barranquilla.",
+      "habilidades_requeridas": [
+        "excel",
+        "gestion_de_inventarios"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "barranquilla",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_020",
+      "version_vacante": 1,
+      "cargo": "Auxiliar de control de existencias",
+      "texto_vacante": "Concilia el stock físico con el registro de almacén, detecta faltantes y prepara la reposición. Se requieren Excel, experiencia en reposición y dieciocho meses de experiencia. Híbrido en Barranquilla.",
+      "habilidades_requeridas": [
+        "excel",
+        "reposicion"
+      ],
+      "experiencia_minima_meses": 18,
+      "ubicacion": "barranquilla",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_021",
+      "version_vacante": 1,
+      "cargo": "Coordinador de almacén",
+      "texto_vacante": "Organiza conteos de inventario y supervisa la reposición. Se requieren gestión de inventarios, reposición y cuatro años de experiencia. Presencial en Barranquilla.",
+      "habilidades_requeridas": [
+        "gestion_de_inventarios",
+        "reposicion"
+      ],
+      "experiencia_minima_meses": 48,
+      "ubicacion": "barranquilla",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_022",
+      "version_vacante": 1,
+      "cargo": "Auxiliar de despacho",
+      "texto_vacante": "Distribuye entregas y reporta desvíos. Se requieren gestión de rutas y seis meses de experiencia. Presencial en Cartagena.",
+      "habilidades_requeridas": [
+        "gestion_de_rutas"
+      ],
+      "experiencia_minima_meses": 6,
+      "ubicacion": "cartagena",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_023",
+      "version_vacante": 1,
+      "cargo": "Analista de demanda",
+      "texto_vacante": "Estima el volumen de reposición a partir de ventas históricas. Se requiere SQL, Excel y dos años de experiencia. Trabajo remoto con equipo en Bogotá.",
+      "habilidades_requeridas": [
+        "sql",
+        "excel"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "bogota",
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_024",
+      "version_vacante": 1,
+      "cargo": "Auxiliar de recepción de mercancías",
+      "texto_vacante": "Registra entradas y salidas de mercancía. No se exige experiencia previa. Ubicación en Barranquilla.",
+      "habilidades_requeridas": [],
+      "experiencia_minima_meses": 0,
+      "ubicacion": "barranquilla",
+      "modalidad": "no_especificado",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_025",
+      "version_vacante": 1,
+      "cargo": "Investigador UX",
+      "texto_vacante": "Planea entrevistas con usuarios y presenta hallazgos en Figma. Ambas habilidades son obligatorias y se requiere un año de experiencia. Trabajo remoto.",
+      "habilidades_requeridas": [
+        "figma",
+        "entrevistas_con_usuarios"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": null,
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_026",
+      "version_vacante": 1,
+      "cargo": "Especialista en usabilidad",
+      "texto_vacante": "Organiza sesiones de observación con participantes que completan tareas en una interfaz. Registra dónde se detienen y propone ajustes con el equipo de producto. Se requieren pruebas con usuarios. Híbrido en Cali.",
+      "habilidades_requeridas": [
+        "pruebas_con_usuarios"
+      ],
+      "experiencia_minima_meses": null,
+      "ubicacion": "cali",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_027",
+      "version_vacante": 1,
+      "cargo": "Diseñador de prototipos",
+      "texto_vacante": "Se requieren Figma y prototipado. No se exige experiencia previa. Trabajo remoto con equipo en Bogotá.",
+      "habilidades_requeridas": [
+        "figma",
+        "prototipado"
+      ],
+      "experiencia_minima_meses": 0,
+      "ubicacion": "bogota",
+      "modalidad": "remoto",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_028",
+      "version_vacante": 1,
+      "cargo": "Especialista en accesibilidad web",
+      "texto_vacante": "Revisa el uso por teclado y comprueba la conformidad de interfaces. Se requieren WCAG y dos años de experiencia. Presencial en Bogotá.",
+      "habilidades_requeridas": [
+        "wcag"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "bogota",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_029",
+      "version_vacante": 1,
+      "cargo": "Diseñador visual de producto",
+      "texto_vacante": "Produce composiciones visuales e ilustraciones para lanzamientos. Se requieren Figma, Illustrator y un año de experiencia. Híbrido en Medellín.",
+      "habilidades_requeridas": [
+        "figma",
+        "illustrator"
+      ],
+      "experiencia_minima_meses": 12,
+      "ubicacion": "medellin",
+      "modalidad": "hibrido",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    },
+    {
+      "vacante_id": "vacante_sint_030",
+      "version_vacante": 1,
+      "cargo": "Técnico de instalaciones eléctricas",
+      "texto_vacante": "Inspecciona tableros y realiza mantenimiento eléctrico. Se requiere experiencia en mantenimiento eléctrico de al menos dos años. Presencial en Cartagena.",
+      "habilidades_requeridas": [
+        "mantenimiento_electrico"
+      ],
+      "experiencia_minima_meses": 24,
+      "ubicacion": "cartagena",
+      "modalidad": "presencial",
+      "fuente_url": null,
+      "fecha_consulta": "2026-11-01",
+      "tipo_dato": "ficticio"
+    }
+  ]
+}

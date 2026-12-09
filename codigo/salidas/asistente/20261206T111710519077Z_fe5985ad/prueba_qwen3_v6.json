@@ -1,0 +1,63 @@
+{
+  "perfil": {
+    "perfil_id": "p_missing",
+    "habilidades": [
+      "Python",
+      "SQL"
+    ],
+    "educacion_texto": null,
+    "experiencia_texto": null,
+    "experiencia_meses": null,
+    "cargo_objetivo": "Analista de datos junior",
+    "categoria_perfil": null,
+    "ubicaciones_preferidas": [],
+    "modalidades_preferidas": [],
+    "tipo_dato": null,
+    "fuente_dataset": null,
+    "fila_origen": null
+  },
+  "vacante_id": "vacante_sint_001",
+  "pregunta": "Que experiencia de mi perfil respalda esta recomendacion?",
+  "resultado": {
+    "version_esquema": "1.0.0",
+    "estado": "informacion_insuficiente",
+    "respuesta": "No se puede determinar qué experiencia del perfil respalda esta recomendación porque el perfil no documenta ninguna experiencia ni meses de experiencia. El requisito de al menos 6 meses de experiencia no puede verificarse debido a la ausencia de información en el perfil. Esta situación se deriva de la comprobación en el ranking de recomendación que indica 'sin_evidencia' para el requisito de experiencia mínima.",
+    "evidencias": [
+      {
+        "evidencia_id": "evidencia_534f3da18abe27335e61",
+        "origen": "vacante",
+        "campo": "experiencia_minima_meses",
+        "entidad_id": "vacante_sint_001",
+        "version": 1,
+        "valor": "6"
+      },
+      {
+        "evidencia_id": "evidencia_eecdf4c14e193e2a7c60",
+        "origen": "recomendacion",
+        "campo": "comprobaciones_requisitos[2]",
+        "entidad_id": "ejecucion_534db7a4d141459882e133822d2b62b1",
+        "version": "requisitos_v1",
+        "valor": "{\"requisito\":\"experiencia_minima_meses\",\"estado\":\"sin_evidencia\",\"valor_perfil\":null,\"valor_requerido\":6}"
+      }
+    ],
+    "advertencias": [
+      "El perfil no documenta experiencia ni meses de experiencia.",
+      "Se rechazó una primera salida inválida del modelo y se corrigió en un único reintento."
+    ],
+    "perfil_id": "p_missing",
+    "version_perfil": 1,
+    "vacante_id": "vacante_sint_001",
+    "version_vacante": 1,
+    "ejecucion_id": "ejecucion_534db7a4d141459882e133822d2b62b1",
+    "metodo_recomendacion": "tfidf",
+    "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+    "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "version_prompt": "asistente_vacantes_v6",
+    "intentos_inferencia": 2,
+    "tiempo_inferencia_segundos": 39.55159269999422
+  },
+  "salidas_brutas": [
+    "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia. No se puede verificar ninguna experiencia específica en el perfil.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_eecdf4c14e193e2a7c60\"\n  ],\n  \"respuesta\": \"No se puede determinar qué experiencia del perfil respalda esta recomendación porque el perfil no documenta ninguna experiencia ni meses de experiencia. La comprobación de que el perfil cumple con el requisito de al menos 6 meses de experiencia está marcada como 'sin_evidencia', lo que indica que no hay información disponible para verificarlo. Este estado se deriva del ranking de recomendación que no puede confirmar la presencia de experiencia en el perfil.\"\n}",
+    "{\n  \"advertencias\": [\n    \"El perfil no documenta experiencia ni meses de experiencia. No se puede atribuir ninguna experiencia a un área específica ni a una empresa, tecnología o tarea concreta.\"\n  ],\n  \"estado\": \"informacion_insuficiente\",\n  \"evidencia_ids\": [\n    \"evidencia_534f3da18abe27335e61\",\n    \"evidencia_eecdf4c14e193e2a7c60\"\n  ],\n  \"respuesta\": \"No se puede determinar qué experiencia del perfil respalda esta recomendación porque el perfil no documenta ninguna experiencia ni meses de experiencia. El requisito de al menos 6 meses de experiencia no puede verificarse debido a la ausencia de información en el perfil. Esta situación se deriva de la comprobación en el ranking de recomendación que indica 'sin_evidencia' para el requisito de experiencia mínima.\"\n}"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "respuestas_evaluadas": 2,
+      "promedio_por_criterio": {
+        "pertinencia": 2,
+        "cobertura": 2,
+        "razonamiento": 2,
+        "claridad": 2
+      },
+      "fortalezas": [
+        "Usé Python con pandas para limpiar una tabla de ventas. (respuesta: «En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas.»)",
+        "Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes. (respuesta: «Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes.»)",
+        "Tiene seis meses de experiencia en análisis de datos, lo cual cumple directamente con el requisito de seis meses de experiencia en análisis de datos. (respuesta: «Tuve seis meses de experiencia en análisis de datos.»)",
+        "Menciona el uso específico de Python para limpiar tablas y SQL para preparar reportes, lo cual demuestra aplicación directa de las habilidades técnicas en tareas de análisis de datos. (respuesta: «Durante ese período limpié tablas con Python y preparé reportes con SQL.»)"
+      ],
+      "acciones_mejora": [
+        "La respuesta menciona que se documentó un reporte, pero no detalla cómo se estructuró o qué tipo de reporte se generó. Se podría mejorar al especificar el formato o el uso del reporte en el contexto de seguimiento. (respuesta: «Comparé el conteo de filas antes y después y documenté los cambios en un reporte.»)",
+        "Aunque la respuesta menciona el uso de Python y SQL en tareas de limpieza y reportes, podría profundizar en cómo estas tareas contribuyeron al análisis de datos, por ejemplo, al identificar patrones o tomar decisiones basadas en los resultados. (respuesta: «Durante ese período limpié tablas con Python y preparé reportes con SQL.»)",
+        "Revisión pendiente de: entrevista_sint_001_pregunta_02."
+      ]
+    }
+  ]
+}

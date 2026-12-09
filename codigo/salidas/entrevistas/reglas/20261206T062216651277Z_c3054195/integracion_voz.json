@@ -1,0 +1,28 @@
+{
+  "motor": "reglas",
+  "modelo": null,
+  "version_modelo": null,
+  "version_prompt_preguntas": null,
+  "version_prompt_evaluacion": null,
+  "parametros_generacion": {},
+  "perfil_id": "perfil_sint_001",
+  "version_perfil": 1,
+  "vacante_id": "vacante_sint_001",
+  "version_vacante": 1,
+  "errores": [],
+  "limitaciones": [
+    "La transcripcion de esta prueba es sintetica; no proviene de Whisper."
+  ],
+  "origen": "integracion_voz",
+  "fuente_transcripcion": "C:\\Dev\\CVertex\\cvertex\\datos\\sinteticos\\entrevistas\\transcripciones_voz.json",
+  "transcripcion_id": "transcripcion_sint_entrevista_python_001",
+  "estado_confirmacion": "confirmada",
+  "confirmacion_simulada_en_esta_ejecucion": true,
+  "respuesta_id": "respuesta_voz_d2f74bca430b",
+  "entrevista_id": "entrevista_sint_001",
+  "pregunta_id": "entrevista_sint_001_pregunta_01",
+  "respuestas_evaluadas": 1,
+  "preguntas_pendientes": [],
+  "fallos_inferencia": [],
+  "evidencias_puntajes": []
+}

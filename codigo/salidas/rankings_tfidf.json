@@ -1,0 +1,1289 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "ejecucion_id": "ejecucion_53c47084cbcc467d9e4fc3848d464556",
+      "solicitud_id": "solicitud_sint_001_tfidf",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "metodo": "tfidf",
+      "version_modelo": "tfidf_v1",
+      "version_politica": "requisitos_v1",
+      "fecha_ejecucion": "2026-11-29T06:00:41.135896+00:00",
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "resultados": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1,
+          "posicion": 1,
+          "puntaje_similitud": 0.5811461181121577,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "python",
+              "valor_requerido": "python"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "sql",
+              "valor_requerido": "sql"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 6,
+              "valor_requerido": 6
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1,
+          "posicion": 2,
+          "puntaje_similitud": 0.5058375597011245,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "python",
+              "valor_requerido": "python"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "sql",
+              "valor_requerido": "sql"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "no_cumple",
+              "valor_perfil": 6,
+              "valor_requerido": 48
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1,
+          "posicion": 3,
+          "puntaje_similitud": 0.28471765385272674,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "sql",
+              "valor_requerido": "sql"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 6,
+              "valor_requerido": 0
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1,
+          "posicion": 4,
+          "puntaje_similitud": 0.26139515201503216,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "python",
+              "valor_requerido": "python"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "sql",
+              "valor_requerido": "sql"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 6,
+              "valor_requerido": 3
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1,
+          "posicion": 5,
+          "puntaje_similitud": 0.23394774915037855,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "sql",
+              "valor_requerido": "sql"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "excel"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "no_cumple",
+              "valor_perfil": 6,
+              "valor_requerido": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ejecucion_id": "ejecucion_5e9c05bc239b4575b81f0a3e3014d666",
+      "solicitud_id": "solicitud_sint_002_tfidf",
+      "perfil_id": "perfil_sint_002",
+      "version_perfil": 1,
+      "metodo": "tfidf",
+      "version_modelo": "tfidf_v1",
+      "version_politica": "requisitos_v1",
+      "fecha_ejecucion": "2026-11-29T06:00:41.135896+00:00",
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "resultados": [
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1,
+          "posicion": 1,
+          "puntaje_similitud": 0.5079225406710944,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "java",
+              "valor_requerido": "java"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "spring_boot",
+              "valor_requerido": "spring_boot"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 36,
+              "valor_requerido": 24
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1,
+          "posicion": 2,
+          "puntaje_similitud": 0.44092747486547557,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "java",
+              "valor_requerido": "java"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "postgresql",
+              "valor_requerido": "postgresql"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 36,
+              "valor_requerido": 36
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1,
+          "posicion": 3,
+          "puntaje_similitud": 0.28691295225889724,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "csharp"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "dotnet"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 36,
+              "valor_requerido": 12
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1,
+          "posicion": 4,
+          "puntaje_similitud": 0.27605936764075656,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "javascript"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "node_js"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 36,
+              "valor_requerido": 24
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1,
+          "posicion": 5,
+          "puntaje_similitud": 0.2652841117766418,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "java",
+              "valor_requerido": "java"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "spring_boot",
+              "valor_requerido": "spring_boot"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "no_cumple",
+              "valor_perfil": 36,
+              "valor_requerido": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ejecucion_id": "ejecucion_12f2253dd4234593bfe55d420af1b558",
+      "solicitud_id": "solicitud_sint_003_tfidf",
+      "perfil_id": "perfil_sint_003",
+      "version_perfil": 1,
+      "metodo": "tfidf",
+      "version_modelo": "tfidf_v1",
+      "version_politica": "requisitos_v1",
+      "fecha_ejecucion": "2026-11-29T06:00:41.135896+00:00",
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "resultados": [
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1,
+          "posicion": 1,
+          "puntaje_similitud": 0.4528159057083719,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "javascript",
+              "valor_requerido": "javascript"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "react",
+              "valor_requerido": "react"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 18,
+              "valor_requerido": 18
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1,
+          "posicion": 2,
+          "puntaje_similitud": 0.3381151075599655,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "javascript",
+              "valor_requerido": "javascript"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "vue"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 18,
+              "valor_requerido": 12
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1,
+          "posicion": 3,
+          "puntaje_similitud": 0.30030058964624307,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "typescript",
+              "valor_requerido": "typescript"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "react",
+              "valor_requerido": "react"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 18,
+              "valor_requerido": 12
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1,
+          "posicion": 4,
+          "puntaje_similitud": 0.24897777640158,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "html",
+              "valor_requerido": "html"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "css",
+              "valor_requerido": "css"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 18,
+              "valor_requerido": 0
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1,
+          "posicion": 5,
+          "puntaje_similitud": 0.2473213815632194,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "react",
+              "valor_requerido": "react"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "figma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ejecucion_id": "ejecucion_1620e938b52b47619146cd816f1e3de0",
+      "solicitud_id": "solicitud_sint_004_tfidf",
+      "perfil_id": "perfil_sint_004",
+      "version_perfil": 1,
+      "metodo": "tfidf",
+      "version_modelo": "tfidf_v1",
+      "version_politica": "requisitos_v1",
+      "fecha_ejecucion": "2026-11-29T06:00:41.135896+00:00",
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "resultados": [
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1,
+          "posicion": 1,
+          "puntaje_similitud": 0.6485958251289705,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "excel",
+              "valor_requerido": "excel"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "gestion_de_inventarios",
+              "valor_requerido": "gestion_de_inventarios"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 24,
+              "valor_requerido": 24
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1,
+          "posicion": 2,
+          "puntaje_similitud": 0.4837157978260002,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "gestion_de_inventarios",
+              "valor_requerido": "gestion_de_inventarios"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "reposicion",
+              "valor_requerido": "reposicion"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "no_cumple",
+              "valor_perfil": 24,
+              "valor_requerido": 48
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1,
+          "posicion": 3,
+          "puntaje_similitud": 0.3913499628803505,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "sql"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "excel",
+              "valor_requerido": "excel"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 24,
+              "valor_requerido": 24
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1,
+          "posicion": 4,
+          "puntaje_similitud": 0.34809946017587,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "excel",
+              "valor_requerido": "excel"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "reposicion",
+              "valor_requerido": "reposicion"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 24,
+              "valor_requerido": 18
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1,
+          "posicion": 5,
+          "puntaje_similitud": 0.24953047929903438,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "wcag"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": 24,
+              "valor_requerido": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ejecucion_id": "ejecucion_41a78a78208744c2963124fba135899e",
+      "solicitud_id": "solicitud_sint_005_tfidf",
+      "perfil_id": "perfil_sint_005",
+      "version_perfil": 1,
+      "metodo": "tfidf",
+      "version_modelo": "tfidf_v1",
+      "version_politica": "requisitos_v1",
+      "fecha_ejecucion": "2026-11-29T06:00:41.135896+00:00",
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "resultados": [
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1,
+          "posicion": 1,
+          "puntaje_similitud": 0.5236166730680812,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "figma",
+              "valor_requerido": "figma"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "entrevistas_con_usuarios",
+              "valor_requerido": "entrevistas_con_usuarios"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": 12
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1,
+          "posicion": 2,
+          "puntaje_similitud": 0.3674805800424844,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "figma",
+              "valor_requerido": "figma"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "prototipado",
+              "valor_requerido": "prototipado"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "cumple",
+              "valor_perfil": null,
+              "valor_requerido": 0
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1,
+          "posicion": 3,
+          "puntaje_similitud": 0.3066452870713386,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "react"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "figma",
+              "valor_requerido": "figma"
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1,
+          "posicion": 4,
+          "puntaje_similitud": 0.1742937353459854,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "pruebas_con_usuarios"
+            }
+          ]
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1,
+          "posicion": 5,
+          "puntaje_similitud": 0.15886705212723445,
+          "comprobaciones_requisitos": [
+            {
+              "requisito": "habilidad",
+              "estado": "cumple",
+              "valor_perfil": "figma",
+              "valor_requerido": "figma"
+            },
+            {
+              "requisito": "habilidad",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": "illustrator"
+            },
+            {
+              "requisito": "experiencia_minima_meses",
+              "estado": "sin_evidencia",
+              "valor_perfil": null,
+              "valor_requerido": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

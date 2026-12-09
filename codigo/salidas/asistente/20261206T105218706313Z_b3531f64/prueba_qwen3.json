@@ -1,0 +1,38 @@
+{
+  "version_esquema": "1.0.0",
+  "casos": [
+    {
+      "caso": "evidence",
+      "pregunta": "Por que recomiendas esta vacante? Explica las habilidades y la experiencia.",
+      "error": {
+        "tipo": "InferenciaAsistenteInvalida",
+        "detalle": "Qwen3 devolvió JSON inválido."
+      }
+    },
+    {
+      "caso": "missing",
+      "pregunta": "Que experiencia de mi perfil respalda esta recomendacion?",
+      "resultado": {
+        "version_esquema": "1.0.0",
+        "estado": "informacion_insuficiente",
+        "respuesta": "No se puede determinar qué experiencia del perfil respalda esta recomendación porque el perfil no documenta ninguna experiencia en análisis de datos ni meses de experiencia. Aunque el perfil menciona habilidades como Python y SQL, que coinciden con las requeridas por la vacante, no hay evidencia de experiencia en análisis de datos. La comprobación de experiencia mínima (6 meses) está marcada como 'sin_evidencia', lo que indica ausencia de información en el perfil sobre este aspecto.",
+        "evidencias": [],
+        "advertencias": [
+          "El perfil no documenta experiencia ni meses de experiencia.",
+          "El perfil no documenta experiencia ni meses de experiencia. La experiencia mínima requerida por la vacante es de seis meses, pero el perfil no proporciona información sobre experiencia en análisis de datos."
+        ],
+        "perfil_id": "perfil_asistente_real_missing",
+        "version_perfil": 1,
+        "vacante_id": "vacante_sint_001",
+        "version_vacante": 1,
+        "ejecucion_id": "ejecucion_dd82b5bcca044d808c7c24c5f949dbd5",
+        "metodo_recomendacion": "tfidf",
+        "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+        "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "version_prompt": "asistente_vacantes_v2",
+        "intentos_inferencia": 1,
+        "tiempo_inferencia_segundos": 25.472294399995008
+      }
+    }
+  ]
+}

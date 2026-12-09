@@ -1,0 +1,14 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "entrevista_id": "entrevista_sint_001",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "vacante_id": "vacante_sint_001",
+      "version_vacante": 1,
+      "cantidad_preguntas": 3,
+      "modalidad_respuesta": "texto"
+    }
+  ]
+}

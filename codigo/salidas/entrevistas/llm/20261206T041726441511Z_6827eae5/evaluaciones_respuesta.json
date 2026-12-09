@@ -1,0 +1,55 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "respuesta_id": "respuesta_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "version_rubrica": "rubrica_v1",
+      "puntajes": {
+        "claridad": 2,
+        "cobertura": 2,
+        "pertinencia": 0,
+        "razonamiento": 2
+      },
+      "fortalezas": [
+        "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas. (respuesta: «En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas.»)",
+        "Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes. (respuesta: «Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes.»)"
+      ],
+      "omisiones": [],
+      "sugerencia_mejora": "Aunque menciona el uso de Python para limpiar datos, no especifica cómo se relaciona con el análisis de datos o cómo contribuyó al reporte de seguimiento, lo cual es clave según la rúbrica. Se recomienda incluir una explicación más directa de cómo esta limpieza influyó en la calidad del reporte o en la toma de decisiones. (respuesta: «En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas.»)"
+    },
+    {
+      "respuesta_id": "respuesta_sint_002",
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "version_rubrica": "rubrica_v1",
+      "puntajes": {
+        "claridad": 2,
+        "cobertura": 2,
+        "pertinencia": 2,
+        "razonamiento": 2
+      },
+      "fortalezas": [
+        "En una práctica usé SQL para consultar fecha y producto de una tabla de ventas con SELECT. (respuesta: «En una práctica usé SQL para consultar fecha y producto de una tabla de ventas con SELECT.»)"
+      ],
+      "omisiones": [],
+      "sugerencia_mejora": "Aunque menciona el uso de SQL para consultar datos, sería más claro especificar cómo se estructuraron los datos (por ejemplo, con filtros o agrupaciones) y cómo estos fueron integrados en un reporte de seguimiento, como se requiere en la pregunta. (respuesta: «En una práctica usé SQL para consultar fecha y producto de una tabla de ventas con SELECT.»)"
+    },
+    {
+      "respuesta_id": "respuesta_sint_003",
+      "pregunta_id": "entrevista_sint_001_pregunta_03",
+      "version_rubrica": "rubrica_v1",
+      "puntajes": {
+        "claridad": 2,
+        "cobertura": 2,
+        "pertinencia": 2,
+        "razonamiento": 2
+      },
+      "fortalezas": [
+        "Tuvieron seis meses de experiencia en análisis de datos. (respuesta: «Tuve seis meses de experiencia en análisis de datos.»)",
+        "Durante ese período limpié tablas con Python y preparé reportes con SQL. (respuesta: «Durante ese período limpié tablas con Python y preparé reportes con SQL.»)"
+      ],
+      "omisiones": [],
+      "sugerencia_mejora": "Aunque menciona el uso de Python y SQL, podría ampliar cómo estas habilidades fueron aplicadas en tareas de análisis de datos específicas, como identificar patrones o resolver problemas de calidad de datos, para mostrar mayor profundidad en el análisis. (respuesta: «Durante ese período limpié tablas con Python y preparé reportes con SQL.»)"
+    }
+  ]
+}

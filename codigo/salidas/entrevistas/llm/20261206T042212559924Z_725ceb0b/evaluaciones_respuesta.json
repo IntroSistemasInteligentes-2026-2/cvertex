@@ -1,0 +1,57 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "respuesta_id": "respuesta_sint_001",
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "version_rubrica": "rubrica_v1",
+      "puntajes": {
+        "claridad": 2,
+        "cobertura": 2,
+        "pertinencia": 2,
+        "razonamiento": 2
+      },
+      "fortalezas": [
+        "En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas. (respuesta: «En un proyecto de práctica usé Python con pandas para limpiar una tabla de ventas.»)",
+        "Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes. (respuesta: «Identifiqué duplicados y fechas nulas, eliminé las filas duplicadas y marqué los valores faltantes.»)"
+      ],
+      "omisiones": [],
+      "sugerencia_mejora": "Comparé el conteo de filas antes y después y documenté los cambios en un reporte. Aunque menciona preparar un reporte, no especifica cómo se usó Python en ese proceso, lo cual podría fortalecer la conexión entre Python y la preparación de reportes. (respuesta: «Comparé el conteo de filas antes y después y documenté los cambios en un reporte.»)"
+    },
+    {
+      "respuesta_id": "respuesta_sint_002",
+      "pregunta_id": "entrevista_sint_001_pregunta_02",
+      "version_rubrica": "rubrica_v1",
+      "puntajes": {
+        "claridad": 2,
+        "cobertura": 0,
+        "pertinencia": 2,
+        "razonamiento": 2
+      },
+      "fortalezas": [
+        "En una práctica usé SQL para consultar fecha y producto de una tabla de ventas con SELECT. (respuesta: «En una práctica usé SQL para consultar fecha y producto de una tabla de ventas con SELECT.»)"
+      ],
+      "omisiones": [
+        "ausencia: La respuesta menciona la consulta de datos con SQL y la exportación de una muestra, pero no describe cómo esos datos fueron utilizados en un reporte de seguimiento, como exige explícitamente la pregunta. La cita E2 solo indica la exportación de la consulta, sin conexión con un reporte, por lo que no cumple con la cobertura requerida en la rubrica. (rúbrica.cobertura: «Se debe evaluar si el candidato describe cómo utilizó SQL para extraer, filtrar o estructurar datos en un proceso de análisis.»)"
+      ],
+      "sugerencia_mejora": "La respuesta no menciona cómo los datos extraídos con SQL fueron utilizados en un reporte de seguimiento. Para cumplir con la cobertura, el candidato debería especificar explícitamente cómo los datos estructurados por SQL fueron integrados o presentados en un reporte de seguimiento. (respuesta: «En una práctica usé SQL para consultar fecha y producto de una tabla de ventas con SELECT.»)"
+    },
+    {
+      "respuesta_id": "respuesta_sint_003",
+      "pregunta_id": "entrevista_sint_001_pregunta_03",
+      "version_rubrica": "rubrica_v1",
+      "puntajes": {
+        "claridad": 2,
+        "cobertura": 2,
+        "pertinencia": 2,
+        "razonamiento": 2
+      },
+      "fortalezas": [
+        "Tuvieron seis meses de experiencia en análisis de datos, lo cual cumple directamente con el requisito de seis meses de experiencia en análisis de datos. (respuesta: «Tuve seis meses de experiencia en análisis de datos.»)",
+        "La respuesta menciona específicamente el uso de Python para limpiar tablas y SQL para preparar reportes, lo cual demuestra una aplicación directa de las habilidades técnicas en tareas de análisis de datos. (respuesta: «Durante ese período limpié tablas con Python y preparé reportes con SQL.»)"
+      ],
+      "omisiones": [],
+      "sugerencia_mejora": "Aunque la respuesta menciona el uso de Python y SQL en tareas de limpieza y reportes, podría profundizar en cómo estas tareas contribuyeron al análisis de datos, por ejemplo, al identificar patrones o tomar decisiones basadas en los resultados. Esto fortalecería el razonamiento sobre el impacto de la experiencia en análisis de datos. (respuesta: «Durante ese período limpié tablas con Python y preparé reportes con SQL.»)"
+    }
+  ]
+}

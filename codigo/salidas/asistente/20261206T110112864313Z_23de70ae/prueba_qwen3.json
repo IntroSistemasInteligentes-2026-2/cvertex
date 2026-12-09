@@ -1,0 +1,46 @@
+{
+  "version_esquema": "1.0.0",
+  "casos": [
+    {
+      "caso": "evidence",
+      "pregunta": "Por que recomiendas esta vacante? Explica las habilidades y la experiencia.",
+      "error": {
+        "tipo": "InferenciaAsistenteInvalida",
+        "detalle": "Qwen3 incluyó en el texto una referencia que no figura en evidencia_ids."
+      }
+    },
+    {
+      "caso": "missing",
+      "pregunta": "Que experiencia de mi perfil respalda esta recomendacion?",
+      "resultado": {
+        "version_esquema": "1.0.0",
+        "estado": "informacion_insuficiente",
+        "respuesta": "No hay experiencia documentada en el perfil que respalde la recomendación, ya que el campo de experiencia no está presente en el perfil. La vacante requiere al menos 6 meses de experiencia, pero este requisito no se cumple ni se puede verificar en el perfil debido a la falta de información sobre experiencia.",
+        "evidencias": [
+          {
+            "evidencia_id": "evidencia_534f3da18abe27335e61",
+            "origen": "vacante",
+            "campo": "experiencia_minima_meses",
+            "entidad_id": "vacante_sint_001",
+            "version": 1,
+            "valor": "6"
+          }
+        ],
+        "advertencias": [
+          "El perfil no documenta experiencia ni meses de experiencia."
+        ],
+        "perfil_id": "perfil_asistente_real_missing",
+        "version_perfil": 1,
+        "vacante_id": "vacante_sint_001",
+        "version_vacante": 1,
+        "ejecucion_id": "ejecucion_56e7f50a3b90494abaef526bbf40cf98",
+        "metodo_recomendacion": "tfidf",
+        "modelo": "qwen3:4b-instruct-2507-q4_K_M",
+        "version_modelo": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "version_prompt": "asistente_vacantes_v3",
+        "intentos_inferencia": 1,
+        "tiempo_inferencia_segundos": 13.980360399989877
+      }
+    }
+  ]
+}

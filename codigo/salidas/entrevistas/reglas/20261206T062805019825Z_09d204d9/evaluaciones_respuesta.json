@@ -1,0 +1,23 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "respuesta_id": "respuesta_voz_f04300a08d75",
+      "pregunta_id": "entrevista_sint_001_pregunta_01",
+      "version_rubrica": "rubrica_v1",
+      "puntajes": {
+        "pertinencia": 1,
+        "cobertura": 1,
+        "razonamiento": 2,
+        "claridad": 2
+      },
+      "fortalezas": [
+        "Menciona explícitamente python."
+      ],
+      "omisiones": [
+        "No se detectó una acción explícita de verificación."
+      ],
+      "sugerencia_mejora": "No se detectó una acción explícita de verificación."
+    }
+  ]
+}

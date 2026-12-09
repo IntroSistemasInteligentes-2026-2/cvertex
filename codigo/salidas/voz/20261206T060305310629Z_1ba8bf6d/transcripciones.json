@@ -1,0 +1,26 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "transcripcion_id": "transcripcion_665c50d842d340f7af38b5209cf8ba82",
+      "audio_ref": "C:\\Dev\\CVertex\\cvertex\\datos\\audio\\prueba_es.wav",
+      "texto_transcrito": null,
+      "texto_final": null,
+      "idioma": "es",
+      "origen_idioma": "configurado",
+      "modelo": "base",
+      "dispositivo": "cpu",
+      "tipo_computo": "int8",
+      "estado_procesamiento": "fallida",
+      "estado_confirmacion": "no_aplica",
+      "segmentos": [],
+      "duracion_audio_segundos": 16.21,
+      "tiempo_transcripcion_segundos": 21.28,
+      "advertencias": [],
+      "error": {
+        "codigo": "error_transcripcion",
+        "detalle": "No se pudo decodificar o transcribir el audio: open() got an unexpected keyword argument 'metadata_errors'"
+      }
+    }
+  ]
+}

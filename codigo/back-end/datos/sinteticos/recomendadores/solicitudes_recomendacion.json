@@ -1,0 +1,1955 @@
+{
+  "version_esquema": "1.0.0",
+  "registros": [
+    {
+      "solicitud_id": "solicitud_sint_001_tfidf",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "tfidf",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_001_embeddings",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_001_embeddings_con_requisitos",
+      "perfil_id": "perfil_sint_001",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings_con_requisitos",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_002_tfidf",
+      "perfil_id": "perfil_sint_002",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "tfidf",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_002_embeddings",
+      "perfil_id": "perfil_sint_002",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_002_embeddings_con_requisitos",
+      "perfil_id": "perfil_sint_002",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings_con_requisitos",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_003_tfidf",
+      "perfil_id": "perfil_sint_003",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "tfidf",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_003_embeddings",
+      "perfil_id": "perfil_sint_003",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_003_embeddings_con_requisitos",
+      "perfil_id": "perfil_sint_003",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings_con_requisitos",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_004_tfidf",
+      "perfil_id": "perfil_sint_004",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "tfidf",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_004_embeddings",
+      "perfil_id": "perfil_sint_004",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_004_embeddings_con_requisitos",
+      "perfil_id": "perfil_sint_004",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings_con_requisitos",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_005_tfidf",
+      "perfil_id": "perfil_sint_005",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "tfidf",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_005_embeddings",
+      "perfil_id": "perfil_sint_005",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    },
+    {
+      "solicitud_id": "solicitud_sint_005_embeddings_con_requisitos",
+      "perfil_id": "perfil_sint_005",
+      "version_perfil": 1,
+      "vacantes_candidatas": [
+        {
+          "vacante_id": "vacante_sint_001",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_002",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_003",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_004",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_005",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_006",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_007",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_008",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_009",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_010",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_011",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_012",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_013",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_014",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_015",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_016",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_017",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_018",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_019",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_020",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_021",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_022",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_023",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_024",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_025",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_026",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_027",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_028",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_029",
+          "version_vacante": 1
+        },
+        {
+          "vacante_id": "vacante_sint_030",
+          "version_vacante": 1
+        }
+      ],
+      "metodo": "embeddings_con_requisitos",
+      "limite": 5,
+      "aplicar_filtros_excluyentes": false
+    }
+  ]
+}
